@@ -23,7 +23,7 @@ function migratePlans(){
  }
  try{localStorage.setItem('rsci-plans-v081',JSON.stringify(plans));localStorage.setItem('rsci-plan-calendar','KR')}catch(_){}
 }
-const worker=new Worker('./site/worker.js?v=082');let seq=0;const pending=new Map();
+const worker=new Worker('./site/worker.js?v=083');let seq=0;const pending=new Map();
 worker.onmessage=e=>{const m=e.data;if(m.status){$('status').textContent=m.status;return}const p=pending.get(m.id);if(p){pending.delete(m.id);m.error?p.reject(Error(m.error)):p.resolve(m.result)}};
 worker.onerror=e=>{for(const p of pending.values())p.reject(Error(e.message||'Worker 오류'));pending.clear();$('status').textContent='실행 환경 오류: '+(e.message||'페이지를 다시 열어 주세요')};
 function call(op,payload={}){return new Promise((resolve,reject)=>{const id=++seq;pending.set(id,{resolve,reject});worker.postMessage({id,op,payload})})}
@@ -31,7 +31,7 @@ function tab(name){document.querySelectorAll('main section.panel').forEach(x=>x.
 document.querySelectorAll('nav button').forEach(x=>x.onclick=()=>tab(x.dataset.tab));
 const fmt=v=>v==null?'—':Number(v).toFixed(2);
 const label=c=>c?c.name+' '+c.title:'알 수 없는 카드';
-function setBusy(v){busy=v;for(const id of ['analyze','rerun','sample','clear','start','style','threshold','tier-run','tier-auto','tier-reviewed','tier-main','tier-png'])$(id).disabled=v||!catalog.length;document.querySelectorAll('#cards select,#cards input,#cards button,#owned button,#ranking button').forEach(x=>x.disabled=v||x.hasAttribute('data-future-current'));$('tier-png').disabled=v||!lastTier}
+function setBusy(v){busy=v;for(const id of ['analyze','rerun','sample','clear','start','style','threshold','tier-run','tier-auto','tier-reviewed','tier-main','tier-png','audit-run'])$(id).disabled=v||!catalog.length;document.querySelectorAll('#cards select,#cards input,#cards button,#owned button,#ranking button').forEach(x=>x.disabled=v||x.hasAttribute('data-future-current'));$('tier-png').disabled=v||!lastTier}
 function changed(){lastTierKey='';lastTier=null;$('tier-png').disabled=true;try{localStorage.setItem('rsci-owned-v080',JSON.stringify(owned));localStorage.setItem('rsci-plans-v081',JSON.stringify(plans))}catch(_){};if(snapshot||results.length){$('status').textContent='보유 카드 변경됨 · 재분석 필요';snapshot=null;results=[];$('matrix').innerHTML='';$('metrics').innerHTML='';$('detail').innerHTML='';$('ranking').textContent='계정을 다시 분석하세요.';$('trial').innerHTML=''}render()}
 function lbText(l){return l<0?'미보유':l===0?'명함':l+'돌'}
 function planned(id){return Array.isArray(plans[id])?plans[id]:[]}
@@ -67,7 +67,7 @@ function renderResults(){
  document.querySelectorAll('[data-case]').forEach(b=>b.onclick=()=>{const [id,k]=b.dataset.case.split('|');detail(results.find(r=>r.event===id&&r.style===+k))});
 }
 function detail(r){const el=$('detail');if(!r)return;if(!r.best){el.innerHTML='<div class="detail"><h3>지원하는 편성에서 덱을 찾지 못했습니다.</h3><p>친구 카드 최소 돌파 및 렌탈 1장, 덱 유형 제한을 확인하세요.</p></div>';return}
- const d=r.best;el.innerHTML='<div class="detail"><h3>'+E(eventLabel(events.find(e=>e.id===r.event)))+' · '+styles[r.style]+'</h3><p>렌탈 포함 '+fmt(d.relative_score)+'점 · 렌탈 없이 '+fmt(r.no_rental?.relative_score)+'점 · 기본 '+fmt(d.base)+' + 스킬 '+fmt(d.skill_bonus)+'</p><div class="deck">'+d.deck.map(c=>'<div class="slot '+(c.support_id===d.rental_id?'rental':'')+'" style="--type:'+type(c.type)[1]+'"><strong>'+E(c.name)+'</strong><small>'+type(c.type)[0]+' · '+c.lb+'돌'+(c.support_id===d.rental_id?' · 렌탈':planned(c.support_id).some(p=>p.date<=events.find(e=>e.id===r.event).date&&p.lb>(owned[c.support_id]??-1))?' · 획득 계획 적용':'')+'</small><small>'+E(byId[c.support_id]?.title)+'</small></div>').join('')+'</div><p>인정 스킬: '+E(d.skills.map(s=>s.name+' (+'+s.points+')').join(' · ')||'등록 없음')+'</p><small>스킬 조사 '+E(d.coverage)+' · '+(d.provisional?'잠정 효과 포함':'표준 벤치마크')+'</small></div>'}
+ const d=r.best;el.innerHTML='<div class="detail"><h3>'+E(eventLabel(events.find(e=>e.id===r.event)))+' · '+styles[r.style]+'</h3><p>렌탈 포함 '+fmt(d.relative_score)+'점 · 렌탈 없이 '+fmt(r.no_rental?.relative_score)+'점 · 기본 '+fmt(d.base)+' + 스킬 '+fmt(d.skill_bonus)+' − 역할 미충족 '+fmt(d.role_penalty)+'</p><div class="deck">'+d.deck.map(c=>'<div class="slot '+(c.support_id===d.rental_id?'rental':'')+'" style="--type:'+type(c.type)[1]+'"><strong>'+E(c.name)+'</strong><small>'+type(c.type)[0]+' · '+c.lb+'돌'+(c.support_id===d.rental_id?' · 렌탈':planned(c.support_id).some(p=>p.date<=events.find(e=>e.id===r.event).date&&p.lb>(owned[c.support_id]??-1))?' · 획득 계획 적용':'')+'</small><small>'+E(byId[c.support_id]?.title)+'</small></div>').join('')+'</div><p>인정 스킬: '+E(d.skills.map(s=>s.name+' (+'+s.points+')').join(' · ')||'등록 없음')+'</p><p>역할 평가: '+E((d.roles||[]).map(r=>r.name+' ('+Math.round(r.coverage*100)+'%, −'+fmt(r.penalty)+')').join(' · ')||'검증된 역할 규칙 없음')+'</p><small>스킬 조사 '+E(d.coverage)+' · '+(d.provisional?'잠정 효과 포함':'표준 벤치마크')+'</small></div>'}
 async function run(){
  if(busy||!catalog.length)return;setBusy(true);tab('results');$('ranking').textContent='계산 중…';$('trial').innerHTML='';$('detail').innerHTML='';results=[];snapshot=null;
  const start=$('start').value,chosen=Number($('style').value),account={...owned},plan=JSON.parse(JSON.stringify(plans));
@@ -122,7 +122,7 @@ function exportTierPNG(){
  const rect=(x,y,w,h,color,r=14)=>{c.fillStyle=color;c.beginPath();if(c.roundRect)c.roundRect(x,y,w,h,r);else c.rect(x,y,w,h);c.fill()};
  function tx(s,x,y,size,color='#243a4a',bold=false,max=Infinity){c.font=(bold?'700 ':'400 ')+size+'px "Malgun Gothic", "Apple SD Gothic Neo", sans-serif';c.fillStyle=color;c.textBaseline='top';s=String(s);if(c.measureText(s).width>max){while(s.length&&c.measureText(s+'…').width>max)s=s.slice(0,-1);s+='…'}c.fillText(s,x,y)}
  const grad=c.createLinearGradient(0,0,W,H);grad.addColorStop(0,'#e4f1fc');grad.addColorStop(1,'#b6d8ef');c.fillStyle=grad;c.fillRect(0,0,W,H);
- tx('UMA FUTURE RESET  /  RSCI v0.8.2',pad,30,23,'#426c8f',true);
+ tx('UMA FUTURE RESET  /  RSCI v0.8.3',pad,30,23,'#426c8f',true);
  tx('한국 서버 리세계 티어표',pad,72,46,'#17354f',true);
  tx(t.start+' 기준  ·  '+tierProfile(t)+'  ·  '+t.event_count+'개 PvP  ·  예상 일정',pad,138,24,'#31556f');
  tx('채용 빈도 60% + 계정 개선량 40%  /  모델 추정치 · 실측 사용률 아님',pad,176,19,'#426c8f');
@@ -146,6 +146,23 @@ function exportTierPNG(){
 $('tier-png').onclick=exportTierPNG;
 $('tier-run').onclick=runTier;
 for(const id of ['tier-auto','tier-reviewed','tier-main'])$(id).onchange=()=>{lastTierKey='';runTier()};
+
+
+const coverageName=s=>({reviewed_partial:'공략 부분 조사',supplemented_partial:'추가 공략 부분 조사',baseline_partial:'기초 규칙 · 검증 부족'}[s]||s);
+
+function wisdomCheck(w){
+ if(!w)return '<small>비교 출처 미확보</small>';
+ const labels={preferred:'우선 추천 일치',alternative:'대체 추천 일치',mismatch:'모델과 공략 차이',unavailable:'대체 후보 편성 불가'};
+ return '<strong>'+E(labels[w.match])+'</strong><small>'+E(w.scope==='scenario'?'시나리오 일반 근거':'대회별 공략 근거')+'</small><small>'+E(w.note)+'</small><small>'+E(w.swaps.map(s=>s.name+' '+(s.delta>=0?'+':'')+fmt(s.delta)+' 원점').join(' / '))+'</small><a href="'+E(w.source)+'" target="_blank" rel="noopener">출처</a>';
+}
+
+async function auditAll(){
+ if(busy||!catalog.length)return;
+ setBusy(true);const out=[];const jobs=events.flatMap(e=>[1,2,3,4].map(style=>({event:e.id,style})));
+ const render=()=>{$('audit-table').innerHTML='<table><thead><tr><th>대회 / 각질</th><th>지능 (구 일본→신 한국)</th><th>새 기준 덱</th><th>스킬 링크 추가/제외</th><th>공략 덱 비교</th><th>지능 공략 대조</th><th>검증 범위</th></tr></thead><tbody>'+out.map(a=>'<tr><th>'+E(eventLabel(events.find(e=>e.id===a.event)))+' · '+styles[a.style]+'</th><td>'+E(a.old_wis)+' → '+E(a.best.deck.find(c=>c.type==='intelligence')?.name||'없음')+'</td><td>'+E(a.best.deck.map(c=>c.name).join(' / '))+'<small>역할 감점 −'+fmt(a.best.role_penalty)+'</small></td><td>+'+a.added+' / −'+a.removed+'</td><td>'+(a.guide_count?a.guide_count+'개 · 최고 '+fmt(a.guide_best)+'점':'완성 편성 자료 없음')+'</td><td>'+wisdomCheck(a.wisdom_evidence)+'</td><td>'+E(coverageName(a.coverage))+'<small>'+E(a.roles.join(' / '))+'</small>'+(a.source?'<a href="'+E(a.source)+'" target="_blank" rel="noopener">참고 공략</a>':'')+'</td></tr>').join('')+'</tbody></table>'};
+ try{for(const j of jobs){$('status').textContent='검증표 계산 '+(out.length+1)+'/'+jobs.length;out.push(await call('audit',j));render()}$('status').textContent='32개 검증표 계산 완료 · 공략 일치율/승률 검증과는 다름'}catch(e){$('status').textContent='검증 오류: '+e.message}finally{setBusy(false)}
+}
+$('audit-run').onclick=auditAll;
 
 $('analyze').onclick=run;$('rerun').onclick=run;
 (async()=>{try{const c=await call('catalog');catalog=c.cards;events=c.events;byId=Object.fromEntries(catalog.map(x=>[x.id,x]));try{migratePlans()}catch(_){}plans=Object.fromEntries(Object.entries(plans).filter(([id,ps])=>byId[id]&&Array.isArray(ps)).map(([id,ps])=>[id,ps.filter(p=>p&&/^\d{4}-\d{2}-\d{2}$/.test(p.date)&&p.date>=byId[id].release&&Number.isInteger(p.lb)&&p.lb>=0&&p.lb<=4)]));owned=Object.fromEntries(Object.entries(owned).filter(([i,l])=>byId[i]&&Number.isInteger(Number(l))&&Number(l)>=0&&Number(l)<=4).map(([i,l])=>[i,Number(l)]));$('type').innerHTML+=Object.entries(types).map(([k,v])=>'<option value="'+k+'">'+v[0]+'</option>').join('');render();setBusy(false);$('status').textContent='준비 완료 · '+catalog.length+'장 · '+events.length+'개 PvP'}catch(e){$('status').textContent='데이터 로드 실패: '+e.message+' · 새로고침하거나 CDN 연결을 확인하세요.'}})();

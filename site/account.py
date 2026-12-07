@@ -1,6 +1,7 @@
 """Account search for RSCI 0.7.0; static benchmark, no win-rate claim."""
 import json, collections, datetime, random, csv, functools
 import deck_engine as d
+import meta_validation as meta
 
 # In-memory Korea calendar overlay; original files remain unchanged.
 SCHEDULE=d.load('kr_schedule.json')
@@ -16,14 +17,17 @@ for i,c in d.C.items():
   c['release']=(datetime.date.fromisoformat(jp)+datetime.timedelta(days=SCHEDULE['forecast_offset_days'])).isoformat();CARD_STATUS[i]='estimated'
  else:c['release']='9999-12-31';CARD_STATUS[i]='unknown'
 for ev,e in d.E.items():e['date']=SCHEDULE['event_dates'][ev]
+meta.activate()
 def valid_ids(ev,ids):return all(d.C[i]['release']<=d.E[ev]['date'] for i in ids)
 REF={}
 TOP=d.load('top_decks.json')
 BY_CASE=collections.defaultdict(list)
 COVERAGE={}
 for r in TOP:
- key=(r['event_id'],r['style']);BY_CASE[key];COVERAGE[key]=r['coverage']
- if valid_ids(key[0],[x['support_id'] for x in r['deck']]):BY_CASE[key].append(r)
+ key=(r['event_id'],r['style']);BY_CASE[key];COVERAGE[key]=meta.status(*key)['coverage']
+ if valid_ids(key[0],[x['support_id'] for x in r['deck']]):
+  try:BY_CASE[key].append(d.evaluate(key[0],key[1],[(x['support_id'],x['lb']) for x in r['deck']]))
+  except ValueError:pass
 @functools.lru_cache(maxsize=None)
 def ensure_ref(ev,k):
  rows=d.search(ev,k,width=32,top=8)
@@ -36,6 +40,16 @@ def ensure_ref(ev,k):
     except ValueError:pass
  merged={tuple(sorted(x['support_id'] for x in r['deck'])):r for r in rows+BY_CASE[ev,k]}
  ranked=sorted(merged.values(),key=lambda r:r['raw_score'],reverse=True)
+ if ranked and (ev,k) in meta.GUIDE_WISDOM:
+  entry=meta.GUIDE_WISDOM[ev,k]
+  for seed in ranked[:8]:
+   old=next((x['support_id'] for x in seed['deck'] if x['type']=='intelligence'),None)
+   if old is None:continue
+   for cid in entry[0]+entry[1]:
+    try:
+     r=d.evaluate(ev,k,[(cid if x['support_id']==old else x['support_id'],x['lb']) for x in seed['deck']]);merged[tuple(sorted(x['support_id'] for x in r['deck']))]=r
+    except ValueError:pass
+  ranked=sorted(merged.values(),key=lambda r:r['raw_score'],reverse=True)
  if not ranked:raise ValueError('한국 참조 덱 없음: '+ev)
  REF[ev,k]=ranked[0]['raw_score'];BY_CASE[ev,k]=ranked[:10]
  return ranked
@@ -145,11 +159,13 @@ def tier_library(start,reviewed):
    guide[key].append((tuple(sorted(map(int,row['card_ids'].split(';')))),float(row['raw_score'])))
  out={}
  for ev,k in list(BY_CASE):
-  if d.E[ev]['date']<start or (reviewed and COVERAGE[ev,k]!='reviewed_partial'):continue
+  if d.E[ev]['date']<start or (reviewed and COVERAGE[ev,k] not in ('reviewed_partial','supplemented_partial')):continue
   rows=ensure_ref(ev,k)
   f=d.FRIEND[ev][0]; seen={tuple(sorted(x['support_id'] for x in r['deck'])):r['raw_score'] for r in rows[:40]}
   for ids,raw in guide[ev,k]:
-   if valid_ids(ev,ids):seen[ids]=max(raw,seen.get(ids,0))
+   if valid_ids(ev,ids):
+    try:seen[ids]=d.evaluate(ev,k,[(i,4) for i in ids])['raw_score']
+    except ValueError:pass
   def add(ids):
    key=tuple(sorted(ids))
    if key in seen:return
@@ -236,6 +252,21 @@ def reroll_tiers(payload):
  all_ssr=sum(c['rarity']==3 and c['release']<=start and c['type'] not in ('friend','group') for c in d.C.values())
  return {'rows':result,'scenario':sr,'start':start,'accounts':len(accounts),'cases':len(cases),'decks':sum(len(x) for x in cases.values()),'comparable':trials,'possible':possible,'all_ssr':all_ssr,'candidate_ssr':len(normal),'peak':peak,'avg_owned':round(sum(map(len,accounts))/len(accounts),1),'auto_friend':auto,'reviewed_only':reviewed,'main_style':main,'event_count':len(event_cases),'main_coverage':sum(main in ks for ks in event_cases.values()) if main else len(event_cases),'top_index':top_index}
 
+
+def audit_case(p):
+ ev=p['event'];k=int(p['style']);rows=ensure_ref(ev,k);best=rows[0];a=meta.status(ev,k)
+ guide=[]
+ with (d.DATA/'guide_deck_comparison.csv').open(encoding='utf-8-sig',newline='') as f:
+  for row in csv.DictReader(f):
+   if row['event_id']!=ev or row['style']!=d.STYLE[k]:continue
+   try:
+    v=d.evaluate(ev,k,[(int(i),4) for i in row['card_ids'].split(';')]);guide.append(v)
+   except ValueError:pass
+ old=next((r for r in TOP if r['event_id']==ev and r['style']==k),None)
+ a.update(best=best,old_wis=next((x['name'] for x in old['deck'] if x['type']=='intelligence'),None) if old else None,guide_count=len(guide),guide_best=round(100*max((x['raw_score'] for x in guide),default=0)/best['raw_score'],2) if guide else None)
+ a['wisdom_evidence']=meta.compare_wisdom(ev,k,best)
+ return a
+
 def dispatch(op,payload):
  p=json.loads(payload)
- return json.dumps({'catalog':lambda:catalog(),'case':lambda:analyze_case(p),'screen':lambda:screen(p),'reroll':lambda:reroll_tiers(p)}[op](),ensure_ascii=False)
+ return json.dumps({'catalog':lambda:catalog(),'case':lambda:analyze_case(p),'screen':lambda:screen(p),'reroll':lambda:reroll_tiers(p),'audit':lambda:audit_case(p)}[op](),ensure_ascii=False)
