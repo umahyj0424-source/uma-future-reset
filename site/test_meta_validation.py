@@ -43,6 +43,11 @@ try:
  # Account search with sample roster, including rental and actual new score.
  res=a.analyze_case({'event':'CM-40','style':1,'start':'2026-12-13','owned':{'30242':4,'30227':4,'30264':4,'30256':4,'30257':4,'30233':4}})
  assert res['best'] and res['best']['model_version']=='0.8.3'
- print('PASS 32 cases and account smoke test',flush=True)
+ for style in (0,1,2,3,4):
+  t=a.reroll_tiers({'start':'2026-12-13','main_style':style,'auto_friend':True,'reviewed_only':True})
+  assert t['cases']>0 and t['rows'] and t['main_style']==style
+  assert all(0<=r['usage_rate']<=1.00001 and 0<=r['expected_uses']<=t['event_count']+.001 and r['index']>=0 for r in t['rows'])
+  print('TIER',style,'cases',t['cases'],'coverage',t['main_coverage'],'decks',t['decks'],'top',[(d.C[r['id']]['name_ko'],r['tier'],r['index']) for r in t['rows'][:3]],flush=True)
+ print('PASS 32 cases, account smoke test and five tier profiles',flush=True)
 finally:
  if not existed:target.unlink(missing_ok=True)
