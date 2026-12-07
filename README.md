@@ -7,3 +7,6 @@ Reroll board: near-best (within two relative points) deck inclusion share summed
 In-memory skill availability gates, source-linked general skill supplements, soft role penalties, selection-aware skill union, full rescoring of old candidates and guide decks, 32-case audit tab. Hypothesis, not calibrated win probability. No card forced into the deck. No full scenario simulation. Original v0.7.0 data untouched.
 
 External wisdom-slot evidence (17 cases, 2 scenario-general) is displayed as a comparison, not a forced scoring prior. Same-slot guide alternatives are included in reference search. Distinct mid/late skill roles for specialized late-surging cards outside the Dreams/long-distance exceptions. Known Forever Young event pairs included. Guide disagreement remains visible.
+
+## v0.8.4 Skill economy
+FT/NT/SP/FR = 35/15/35/15. Budget proxy 450 + 45 × summed benchmark SP + initial SP; assumed whole-family costs 300/150 (gold/white). Hint training level 1 + card bonus, capped 5; published discount 0/10/20/30/35/40%, availability proxy .55+.0025×rate capped .90. No event hint discount assumed. Budget-constrained deterministic greedy purchase selection; skill/role overlap subtracted. No actual prices or observed Pt budgets, not a calibrated simulator. Source https://altema.jp/umamusume/hint. Old deck candidates rescored; original files unchanged.
