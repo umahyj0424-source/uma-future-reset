@@ -1,11 +1,9 @@
-# UMA FUTURE RESET — RSCI v0.8.0 alpha
+# UMA FUTURE RESET — RSCI v0.8.1 alpha
 
-Static GitHub Pages prototype. Existing RSCI_v0.7.0 files are unchanged.
-
-- Enable Pages in Settings > Pages > Deploy from a branch > main / (root) after merging.
-- No build step. For local testing run a local HTTP server from repository root (python -m http.server 8000).
-- Browser worker uses pinned Pyodide v0.26.4 from jsDelivr and loads the existing Python model/data files.
-- Actual account-specific beam search with max one rental; also tests stored top decks. Personal acquisition screening is limited to stored candidates; explicit card acquisition can be rerun.
-- General reroll tiers, low-cost acquisition eligibility, future ownership plans, and account comparison are NOT implemented in this alpha.
-- The model is not a win rate or complete scenario simulation. Search is approximate; 100 is a stored reference, not a guaranteed optimum. Unreviewed skill coverage and provisional effects remain.
-- No analytics or server-side account storage. Account selection uses localStorage.
+Static GitHub Pages frontend using the original RSCI_v0.7.0 engine and data, unchanged.
+- Full Japanese snapshot catalog search; current inventory and multiple dated cumulative limit-break plans are separate, stored locally.
+- Plans become available only on/after Japanese release and acquisition date; later entries cannot reduce an already attained limit break.
+- Account analysis, one rental, personal acquisition screening and re-evaluation include these plans.
+- General reroll board is a provisional restricted-library estimator: 60 fixed-seed synthetic rosters, 45/65/85% candidate ownership, stored top decks only, max one rental, conditional mean improvement on feasible-baseline trials, separate scenario section. Defaults to partially reviewed skill cases and automatic full-LB future scenario friends. Not full roster sampling or an exhaustive marginal optimizer.
+- Unranked and out-of-library cards are not low-tier claims. Thresholds relative to max are heuristic. No art assets included.
+- GitHub Pages main / root; pinned Pyodide runtime from jsDelivr. No server storage. 100 is approximate stored reference, not win rate.

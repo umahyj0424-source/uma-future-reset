@@ -16,7 +16,7 @@ async function setup(){
    runtime.FS.writeFile('/rsci/'+p,new Uint8Array(await r.arrayBuffer()));
    self.postMessage({status:'기존 DB 로드 '+(++done)+'/'+files.length});
   }));
-  const a=await fetch(new URL('site/account.py',root));if(!a.ok)throw Error('account.py: '+a.status);
+  const a=await fetch(new URL('site/account.py?v=081',root));if(!a.ok)throw Error('account.py: '+a.status);
   runtime.FS.writeFile('/rsci/tools/account.py',new Uint8Array(await a.arrayBuffer()));
   await runtime.runPythonAsync("import sys\nsys.path.insert(0, '/rsci/tools')\nimport account");
  })();

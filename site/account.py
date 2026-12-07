@@ -1,5 +1,5 @@
 """Account search for RSCI 0.7.0; static benchmark, no win-rate claim."""
-import json, collections
+import json, collections, datetime, random
 import deck_engine as d
 
 REF={(r['event_id'],r['style']):r['raw_score'] for r in d.load('reference_decks.json')}
@@ -12,6 +12,21 @@ def catalog():
 
 def normalize_owned(owned):
  return {int(i):int(lb) for i,lb in owned.items() if int(i) in d.C and int(lb) in range(5)}
+
+
+def effective_owned(payload,date):
+ """Starting inventory plus dated cumulative limit-break plans; never downgrade."""
+ start=payload.get('start','2025-08-24')
+ owned={i:lb for i,lb in normalize_owned(payload['owned']).items() if d.C[i]['release']<=start and d.C[i]['release']<=date}
+ for key,steps in payload.get('plans',{}).items():
+  i=int(key)
+  if i not in d.C or not isinstance(steps,list):continue
+  for step in steps:
+   try:
+    when=step['date'];lb=int(step['lb']);datetime.date.fromisoformat(when)
+   except (ValueError,TypeError,KeyError):continue
+   if 0<=lb<=4 and d.C[i]['release']<=when<=date:owned[i]=max(owned.get(i,-1),lb)
+ return owned
 
 def solve(ev,k,owned,rental=True,width=16,top=6):
  f,minlb=d.FRIEND[ev]; date=d.E[ev]['date']; friend=[]
@@ -64,16 +79,16 @@ def solve(ev,k,owned,rental=True,width=16,top=6):
  return best
 
 def analyze_case(payload):
- ev=payload['event']; k=int(payload['style']); owned=normalize_owned(payload['owned']); start=payload.get('start','2025-08-24');owned={i:lb for i,lb in owned.items() if d.C[i]['release']<=start}
+ ev=payload['event']; k=int(payload['style']); owned=effective_owned(payload,d.E[ev]['date'])
  best=solve(ev,k,owned,True); no=solve(ev,k,owned,False)
  if no and (not best or no['raw_score']>best['raw_score']):best=no
- return {'event':ev,'style':k,'best':best,'no_rental':no}
+ return {'event':ev,'style':k,'best':best,'no_rental':no,'effective_owned':owned}
 
 def screen(payload):
  """Only stored full-LB reference candidates. Screening, not an exhaustive marginal search."""
- owned=normalize_owned(payload['owned']); start=payload.get('start','2025-08-24');owned={i:lb for i,lb in owned.items() if d.C[i]['release']<=start};cases=payload['cases']; gains=collections.defaultdict(dict)
+ start=payload.get('start','2025-08-24');cases=payload['cases']; gains=collections.defaultdict(dict)
  for case in cases:
-  ev,k=case['event'],int(case['style']); baseline=(case.get('best') or {}).get('relative_score',0)
+  ev,k=case['event'],int(case['style']); owned=effective_owned(payload,d.E[ev]['date']); baseline=(case.get('best') or {}).get('relative_score',0)
   for row in BY_CASE[ev,k]:
    missing=[x['support_id'] for x in row['deck'] if owned.get(x['support_id'],-1)<x['lb']]
    if len(missing)>2:continue
@@ -83,6 +98,55 @@ def screen(payload):
     if d.C[i]['release']<=start:gains[i][ev,k]=max(gain,gains[i].get((ev,k),0))
  return sorted([{'id':i,'gain':round(sum(v.values())/max(1,len(cases)),3),'cases':len(v)} for i,v in gains.items()],key=lambda x:(x['gain'],x['cases']),reverse=True)
 
+
+def reroll_tiers(payload):
+ """Restricted candidate-library marginal values, NOT exhaustive account optimization.
+ Synthetic rosters sampled once at the start; full-LB cards, one full-LB rental.
+ Only comparisons with a feasible baseline contribute to score. Unlocks counted separately.
+ """
+ start=payload.get('start','2025-08-24');datetime.date.fromisoformat(start)
+ auto=bool(payload.get('auto_friend',True)); reviewed=bool(payload.get('reviewed_only',True))
+ cases={key:rows for key,rows in BY_CASE.items() if d.E[key[0]]['date']>=start and (not reviewed or rows[0]['coverage']=='reviewed_partial')}
+ ids=sorted({x['support_id'] for rows in cases.values() for r in rows for x in r['deck'] if d.C[x['support_id']]['release']<=start and d.C[x['support_id']]['rarity']==3})
+ scenario={d.FRIEND[ev][0] for ev,k in cases}
+ normal=[i for i in ids if d.C[i]['type'] not in ('friend','group')]
+ rng=random.Random(8041); accounts=[]
+ for probability in (.45,.65,.85):
+  for _ in range(20):accounts.append({i for i in ids if rng.random()<probability})
+ sums=collections.defaultdict(float); perstyle=collections.defaultdict(lambda:collections.defaultdict(float)); affected=collections.defaultdict(set); hits=collections.Counter(); unlocks=collections.Counter(); eligible=collections.Counter(); trials=0; possible=0
+ for (ev,k),rows in cases.items():
+  f,minlb=d.FRIEND[ev]; future_auto={f} if auto and d.C[f]['release']>start else set()
+  decks=[(set(x['support_id'] for x in r['deck']),100*r['raw_score']/REF[ev,k]) for r in rows]
+  for account in accounts:
+   possible+=1; have=account|future_auto
+   gaps=[(cards-have,v) for cards,v in decks]; feasible=[v for miss,v in gaps if len(miss)<=1]; best=max(feasible,default=None)
+   improvements={}
+   for missing,v in gaps:
+    if len(missing)!=2:continue
+    for i in missing:
+     if i in normal:improvements[i]=max(v,improvements.get(i,0))
+   if best is None:
+    for i in improvements:unlocks[i]+=1
+    continue
+   trials+=1
+   for i in normal:
+    if i in have:continue
+    eligible[i]+=1;gain=max(0,improvements.get(i,0)-best)
+    if gain>1e-8:
+     sums[i]+=gain;perstyle[i][k]+=gain;affected[i].add(ev);hits[i]+=1
+ result=[]
+ for i in normal:
+  gain=sums[i]/max(1,eligible[i]);tot=sums[i];dominant=max(perstyle[i],key=perstyle[i].get,default=0);share=perstyle[i].get(dominant,0)/tot if tot else 0
+  result.append({'id':i,'gain':round(gain,4),'eligible':eligible[i],'hits':hits[i],'unlocks':unlocks[i],'pvp':len(affected[i]),'style':dominant,'style_share':round(share,3)})
+ peak=max((r['gain'] for r in result),default=0)
+ for r in result:
+  g=r['gain']
+  r['tier']='unranked' if g<=0 or r['eligible']<5 else 'special' if r['style_share']>=.65 and g>=peak*.25 else '1' if g>=peak*.7 else '1.5' if g>=peak*.4 else '2' if g>=peak*.15 else 'conditional'
+ result.sort(key=lambda r:(r['gain'],r['hits']),reverse=True)
+ sr=[{'id':i,'available':d.C[i]['release']<=start,'min_lb':max(d.FRIEND[ev][1] for ev,k in cases if d.FRIEND[ev][0]==i),'events':sorted({ev for ev,k in cases if d.FRIEND[ev][0]==i})} for i in sorted(scenario)]
+ all_ssr=sum(c['rarity']==3 and c['release']<=start and c['type'] not in ('friend','group') for c in d.C.values())
+ return {'rows':result,'scenario':sr,'start':start,'accounts':len(accounts),'cases':len(cases),'decks':sum(len(x) for x in cases.values()),'comparable':trials,'possible':possible,'all_ssr':all_ssr,'candidate_ssr':len(normal),'peak':peak,'auto_friend':auto,'reviewed_only':reviewed}
+
 def dispatch(op,payload):
  p=json.loads(payload)
- return json.dumps({'catalog':lambda:catalog(),'case':lambda:analyze_case(p),'screen':lambda:screen(p)}[op](),ensure_ascii=False)
+ return json.dumps({'catalog':lambda:catalog(),'case':lambda:analyze_case(p),'screen':lambda:screen(p),'reroll':lambda:reroll_tiers(p)}[op](),ensure_ascii=False)
