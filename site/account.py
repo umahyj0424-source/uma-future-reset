@@ -2,6 +2,7 @@
 import json, collections, datetime, random, csv, functools
 import deck_engine as d
 import meta_validation as meta
+import skill_economy as economy
 
 # In-memory Korea calendar overlay; original files remain unchanged.
 SCHEDULE=d.load('kr_schedule.json')
@@ -18,6 +19,7 @@ for i,c in d.C.items():
  else:c['release']='9999-12-31';CARD_STATUS[i]='unknown'
 for ev,e in d.E.items():e['date']=SCHEDULE['event_dates'][ev]
 meta.activate()
+economy.activate()
 def valid_ids(ev,ids):return all(d.C[i]['release']<=d.E[ev]['date'] for i in ids)
 REF={}
 TOP=d.load('top_decks.json')
@@ -90,7 +92,7 @@ def solve(ev,k,owned,rental=True,width=16,top=6):
    for cid,c in d.C.items():
     if c['type']!=t or c['release']>date or c['char_id']==d.C[f]['char_id']:continue
     lb=owned.get(cid,-1)
-    if lb>=0:rows[0].append((d.card_base(ev,cid,lb,shape)+d.B.get((ev,k,cid),{}).get('bonus',0),cid,lb,0))
+    if lb>=0:rows[0].append((d.card_base(ev,cid,lb,shape)+economy.proxy(ev,k,cid,lb),cid,lb,0))
     if rental and lb<4:rows[1].append((d.card_base(ev,cid,4,shape)+d.B.get((ev,k,cid),{}).get('bonus',0),cid,4,1))
    pools[t]=sorted(rows[0],reverse=True)[:max(top,12)]+sorted(rows[1],reverse=True)[:top]
   for flb,fr in friend:

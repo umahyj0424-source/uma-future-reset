@@ -1,7 +1,7 @@
 name: RSCI model checks
 on:
   push:
-    branches: ['rsci-web-v0.8.3', main]
+    branches: ['rsci-web-v0.8.4', main]
     paths: ['site/**', 'RSCI_v0.7.0/**', '.github/workflows/rsci-check.yml']
   pull_request:
     paths: ['site/**', 'RSCI_v0.7.0/**', '.github/workflows/rsci-check.yml']
@@ -10,12 +10,12 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m py_compile site/account.py site/meta_validation.py
+      - run: python -m py_compile site/account.py site/meta_validation.py site/skill_economy.py
       - run: node --check site/app.js && node --check site/worker.js
       - run: python site/test_meta_validation.py
