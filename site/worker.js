@@ -16,9 +16,10 @@ async function setup(){
    runtime.FS.writeFile('/rsci/'+p,new Uint8Array(await r.arrayBuffer()));
    self.postMessage({status:'기존 DB 로드 '+(++done)+'/'+files.length});
   }));
-  const a=await fetch(new URL('site/account.py?v=083',root));if(!a.ok)throw Error('account.py: '+a.status);
+  const a=await fetch(new URL('site/account.py?v=084',root));if(!a.ok)throw Error('account.py: '+a.status);
   runtime.FS.writeFile('/rsci/tools/account.py',new Uint8Array(await a.arrayBuffer()));
-  const m=await fetch(new URL('site/meta_validation.py?v=083',root));if(!m.ok)throw Error('meta_validation.py: '+m.status);runtime.FS.writeFile('/rsci/tools/meta_validation.py',new Uint8Array(await m.arrayBuffer()));
+  const m=await fetch(new URL('site/meta_validation.py?v=084',root));if(!m.ok)throw Error('meta_validation.py: '+m.status);runtime.FS.writeFile('/rsci/tools/meta_validation.py',new Uint8Array(await m.arrayBuffer()));
+  const econ=await fetch(new URL('site/skill_economy.py?v=084',root));if(!econ.ok)throw Error('skill_economy.py: '+econ.status);runtime.FS.writeFile('/rsci/tools/skill_economy.py',new Uint8Array(await econ.arrayBuffer()));
   const s=await fetch(new URL('site/kr_schedule.json?v=082',root));if(!s.ok)throw Error('kr_schedule.json: '+s.status);runtime.FS.writeFile('/rsci/data/kr_schedule.json',new Uint8Array(await s.arrayBuffer()));
   await runtime.runPythonAsync("import sys\nsys.path.insert(0, '/rsci/tools')\nimport account");
  })();
