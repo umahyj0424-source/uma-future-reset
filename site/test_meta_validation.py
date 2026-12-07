@@ -36,6 +36,10 @@ try:
    n+=1
    print(ev,k,'wisdom',audit['old_wis'],'->',next(x['name'] for x in r['deck'] if x['type']=='intelligence'),'guide',audit['guide_count'],audit['guide_best'],'links',audit['added'],audit['removed'],flush=True)
  assert n==32
+ assert len(m.GUIDE_WISDOM)==17
+ for (ev,k),entry in m.GUIDE_WISDOM.items():
+  x=a.audit_case({'event':ev,'style':k})['wisdom_evidence'];assert x and x['match'] in ('preferred','alternative','mismatch','unavailable')
+  print('GUIDE_WISDOM',ev,k,x['scope'],x['match'],[(s['name'],s['delta']) for s in x['swaps']],flush=True)
  # Account search with sample roster, including rental and actual new score.
  res=a.analyze_case({'event':'CM-40','style':1,'start':'2026-12-13','owned':{'30242':4,'30227':4,'30264':4,'30256':4,'30257':4,'30233':4}})
  assert res['best'] and res['best']['model_version']=='0.8.3'

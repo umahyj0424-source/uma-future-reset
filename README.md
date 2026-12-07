@@ -5,3 +5,5 @@ Reroll board: near-best (within two relative points) deck inclusion share summed
 
 ## v0.8.3
 In-memory skill availability gates, source-linked general skill supplements, soft role penalties, selection-aware skill union, full rescoring of old candidates and guide decks, 32-case audit tab. Hypothesis, not calibrated win probability. No card forced into the deck. No full scenario simulation. Original v0.7.0 data untouched.
+
+External wisdom-slot evidence (17 cases, 2 scenario-general) is displayed as a comparison, not a forced scoring prior. Same-slot guide alternatives are included in reference search. Distinct mid/late skill roles for specialized late-surging cards outside the Dreams/long-distance exceptions. Known Forever Young event pairs included. Guide disagreement remains visible.

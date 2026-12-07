@@ -149,10 +149,17 @@ for(const id of ['tier-auto','tier-reviewed','tier-main'])$(id).onchange=()=>{la
 
 
 const coverageName=s=>({reviewed_partial:'공략 부분 조사',supplemented_partial:'추가 공략 부분 조사',baseline_partial:'기초 규칙 · 검증 부족'}[s]||s);
+
+function wisdomCheck(w){
+ if(!w)return '<small>비교 출처 미확보</small>';
+ const labels={preferred:'우선 추천 일치',alternative:'대체 추천 일치',mismatch:'모델과 공략 차이',unavailable:'대체 후보 편성 불가'};
+ return '<strong>'+E(labels[w.match])+'</strong><small>'+E(w.scope==='scenario'?'시나리오 일반 근거':'대회별 공략 근거')+'</small><small>'+E(w.note)+'</small><small>'+E(w.swaps.map(s=>s.name+' '+(s.delta>=0?'+':'')+fmt(s.delta)+' 원점').join(' / '))+'</small><a href="'+E(w.source)+'" target="_blank" rel="noopener">출처</a>';
+}
+
 async function auditAll(){
  if(busy||!catalog.length)return;
  setBusy(true);const out=[];const jobs=events.flatMap(e=>[1,2,3,4].map(style=>({event:e.id,style})));
- const render=()=>{$('audit-table').innerHTML='<table><thead><tr><th>대회 / 각질</th><th>지능 (구 일본→신 한국)</th><th>새 기준 덱</th><th>스킬 링크 추가/제외</th><th>공략 덱 비교</th><th>검증 범위</th></tr></thead><tbody>'+out.map(a=>'<tr><th>'+E(eventLabel(events.find(e=>e.id===a.event)))+' · '+styles[a.style]+'</th><td>'+E(a.old_wis)+' → '+E(a.best.deck.find(c=>c.type==='intelligence')?.name||'없음')+'</td><td>'+E(a.best.deck.map(c=>c.name).join(' / '))+'<small>역할 감점 −'+fmt(a.best.role_penalty)+'</small></td><td>+'+a.added+' / −'+a.removed+'</td><td>'+(a.guide_count?a.guide_count+'개 · 최고 '+fmt(a.guide_best)+'점':'완성 편성 자료 없음')+'</td><td>'+E(coverageName(a.coverage))+'<small>'+E(a.roles.join(' / '))+'</small>'+(a.source?'<a href="'+E(a.source)+'" target="_blank" rel="noopener">참고 공략</a>':'')+'</td></tr>').join('')+'</tbody></table>'};
+ const render=()=>{$('audit-table').innerHTML='<table><thead><tr><th>대회 / 각질</th><th>지능 (구 일본→신 한국)</th><th>새 기준 덱</th><th>스킬 링크 추가/제외</th><th>공략 덱 비교</th><th>지능 공략 대조</th><th>검증 범위</th></tr></thead><tbody>'+out.map(a=>'<tr><th>'+E(eventLabel(events.find(e=>e.id===a.event)))+' · '+styles[a.style]+'</th><td>'+E(a.old_wis)+' → '+E(a.best.deck.find(c=>c.type==='intelligence')?.name||'없음')+'</td><td>'+E(a.best.deck.map(c=>c.name).join(' / '))+'<small>역할 감점 −'+fmt(a.best.role_penalty)+'</small></td><td>+'+a.added+' / −'+a.removed+'</td><td>'+(a.guide_count?a.guide_count+'개 · 최고 '+fmt(a.guide_best)+'점':'완성 편성 자료 없음')+'</td><td>'+wisdomCheck(a.wisdom_evidence)+'</td><td>'+E(coverageName(a.coverage))+'<small>'+E(a.roles.join(' / '))+'</small>'+(a.source?'<a href="'+E(a.source)+'" target="_blank" rel="noopener">참고 공략</a>':'')+'</td></tr>').join('')+'</tbody></table>'};
  try{for(const j of jobs){$('status').textContent='검증표 계산 '+(out.length+1)+'/'+jobs.length;out.push(await call('audit',j));render()}$('status').textContent='32개 검증표 계산 완료 · 공략 일치율/승률 검증과는 다름'}catch(e){$('status').textContent='검증 오류: '+e.message}finally{setBusy(false)}
 }
 $('audit-run').onclick=auditAll;

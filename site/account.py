@@ -40,6 +40,16 @@ def ensure_ref(ev,k):
     except ValueError:pass
  merged={tuple(sorted(x['support_id'] for x in r['deck'])):r for r in rows+BY_CASE[ev,k]}
  ranked=sorted(merged.values(),key=lambda r:r['raw_score'],reverse=True)
+ if ranked and (ev,k) in meta.GUIDE_WISDOM:
+  entry=meta.GUIDE_WISDOM[ev,k]
+  for seed in ranked[:8]:
+   old=next((x['support_id'] for x in seed['deck'] if x['type']=='intelligence'),None)
+   if old is None:continue
+   for cid in entry[0]+entry[1]:
+    try:
+     r=d.evaluate(ev,k,[(cid if x['support_id']==old else x['support_id'],x['lb']) for x in seed['deck']]);merged[tuple(sorted(x['support_id'] for x in r['deck']))]=r
+    except ValueError:pass
+  ranked=sorted(merged.values(),key=lambda r:r['raw_score'],reverse=True)
  if not ranked:raise ValueError('한국 참조 덱 없음: '+ev)
  REF[ev,k]=ranked[0]['raw_score'];BY_CASE[ev,k]=ranked[:10]
  return ranked
@@ -254,6 +264,7 @@ def audit_case(p):
    except ValueError:pass
  old=next((r for r in TOP if r['event_id']==ev and r['style']==k),None)
  a.update(best=best,old_wis=next((x['name'] for x in old['deck'] if x['type']=='intelligence'),None) if old else None,guide_count=len(guide),guide_best=round(100*max((x['raw_score'] for x in guide),default=0)/best['raw_score'],2) if guide else None)
+ a['wisdom_evidence']=meta.compare_wisdom(ev,k,best)
  return a
 
 def dispatch(op,payload):

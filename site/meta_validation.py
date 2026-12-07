@@ -46,8 +46,12 @@ def roles(ev,k):
      ('CM-44',2):[203711],('CM-44',3):[203831],('CM-44',4):[200641],
      ('CM-45',2):[203441],('CM-45',3):[203831]}
   if (ev,k) in R:add('공략 기반 종반 가속 후보',R[ev,k],10)
-  if k==3:add('선입 전용 속도: 신속 과감/독립독보',[200591,203591],10)
-  if k==4:add('추입 전용 속도: 월영일섬/즉단즉결',[201453,203761],10)
+  if k==3 and ev not in ('CM-44','CM-45'):
+   add('선입 중반 속도: 신속 과감',[200591],8)
+   add('선입 종반 속도: 독립독보',[203591],8)
+  if k==4 and ev not in ('CM-43','CM-44','CM-45'):
+   add('추입 직선 속도: 월영일섬',[201453],8)
+   add('추입 종반 속도: 즉단즉결',[203761],8)
  return out
 
 # Recover source routes from the existing v0.5.1 match table. Explicit supplements
@@ -94,6 +98,8 @@ supplement(202842,202841,'모래 털기',1,'recovery_mixed',[10110,30211,30222,3
 supplement(203272,203272,'선봉대장',1,'speed',[],[30227])
 # Gold event choice: fixed 月影一閃 + one of 電光石火 / 即断即決.
 d.BUNDLES[30268]=[{201453,202401},{201453,203761}]
+# Published Forever Young paired event options, not four simultaneously.
+d.BUNDLES[30289]=[{202831,204191},{201612,204181}]
 
 SOURCES={
  'CM-40':'https://umamusumelabo.com/beginner/mujintou-support-ranking',
@@ -196,3 +202,37 @@ def activate():
 
 def status(ev,k):
  return dict(event=ev,style=k,coverage=d.B[ev,k,d.FRIEND[ev][0]]['coverage'],original_coverage=CASE_COVERAGE[ev,k],added=ADDED[ev,k],removed=REMOVED[ev,k],roles=[x[0] for x in assessed(ev,k)],source=SOURCES[ev] if k==1 else None)
+
+# External card-slot checks: candidate sets from textual guide recommendations.
+# "scenario" evidence is weaker than event-specific and is not a correctness assertion.
+GUIDE_WISDOM={
+ ('CM-40',1):([30227],[],'scenario','무인도 도주 일반 추천; 해당 대회 확정 아님','https://umamusumelabo.com/beginner/mujintou-support-ranking'),
+ ('CM-41',1):([30227],[],'scenario','무인도 일반 추천; 단거리 지능 0장 편성도 가능해 이 모델의 편성 제약에 유의','https://umamusumelabo.com/beginner/mujintou-support-ranking'),
+ ('LoH-13',1):([30211],[30227],'event','상위권 코파노 리키, 플래4 다스카 대체','https://umamusumelabo.com/ikusei/loh-nigeikusei-202511'),
+ ('CM-42',1):([30227],[],'event','한신 마일 도주 지능 추천','https://note.com/umamusume_sui/n/n8fbc14a165a4'),
+ ('CM-43',1):([30261],[30227],'event','장거리 윈바 우선, 다스카 대체','https://note.com/umamusume_sui/n/n4bc8b6adb8ca'),
+ ('LoH-14',1):([30149],[30227,30238],'event','상위권 컨센트레이션 필요; 자체 컨센트레이션/미채용 시 다스카 또는 이쿠노','https://umamusumelabo.com/ikusei/loh-nige-202602'),
+ ('CM-44',1):([30289],[],'event','Dreams 시나리오에서 포에버 영 추천','https://note.com/umamusume_sui/n/neb28dce96e79'),
+ ('CM-45',1):([30289],[],'event','더트 진화 및 훈련 성능','https://umamusumelabo.com/ikusei/chanmi-nigeikusei-202604'),
+ ('CM-40',3):([30248],[30233],'event','기존 공략 선입 추천/대체','https://umamusumelabo.com/ikusei/chanmi-sasiikusei-202509'),
+ ('CM-42',3):([30248],[],'event','한신 마일 선입 전용 금스킬 2종 및 달려 내려가기','https://umamusumelabo.com/ikusei/chanmimile-sasiikusei-202512'),
+ ('CM-42',4):([30268],[],'event','추입 뒤랑달 우선; 육성 본체와 중복 불가','https://note.com/umamusume_sui/n/n8fbc14a165a4'),
+ ('CM-43',2):([30261],[],'event','장거리 선행 지능 윈바 우선','https://note.com/umamusume_sui/n/n4bc8b6adb8ca'),
+ ('CM-43',3):([30261],[30248],'event','장거리 윈바 또는 선입 데어링 택트','https://note.com/umamusume_sui/n/n4bc8b6adb8ca'),
+ ('CM-43',4):([30261],[30201],'event','장거리 윈바, 미보유 시 타이신','https://note.com/umamusume_sui/n/n4bc8b6adb8ca'),
+ **{('CM-44',k):([30289],[],'event','Dreams 기본 지능 포에버 영 추천','https://note.com/umamusume_sui/n/neb28dce96e79') for k in (2,3,4)}
+}
+def compare_wisdom(ev,k,best):
+ entry=GUIDE_WISDOM.get((ev,k))
+ if not entry:return None
+ preferred,alternative,scope,note,source=entry
+ old=next((x['support_id'] for x in best['deck'] if x['type']=='intelligence'),None)
+ if old is None:return None
+ swaps=[]
+ for cid in preferred+alternative:
+  if cid not in d.C or d.C[cid]['release']>d.E[ev]['date']:continue
+  try:
+   r=d.evaluate(ev,k,[(cid if x['support_id']==old else x['support_id'],x['lb']) for x in best['deck']])
+   swaps.append(dict(id=cid,name=d.C[cid]['name_ko'],delta=round(r['raw_score']-best['raw_score'],3),kind='preferred' if cid in preferred else 'alternative'))
+  except ValueError:pass
+ return dict(scope=scope,note=note,source=source,preferred=preferred,alternative=alternative,swaps=swaps,match='preferred' if old in preferred else 'alternative' if old in alternative else 'mismatch' if swaps else 'unavailable')
