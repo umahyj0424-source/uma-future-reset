@@ -1,0 +1,4550 @@
+[
+  {
+    "event_id": "CM-40",
+    "style": 1,
+    "deck": [
+      {
+        "support_id": 30215,
+        "lb": 4,
+        "name": "스틸 인 러브",
+        "type": "speed",
+        "base": 78.3848,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30245,
+        "lb": 4,
+        "name": "보드카",
+        "type": "power",
+        "base": 75.9131,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30250,
+        "lb": 4,
+        "name": "부에나 비스타",
+        "type": "power",
+        "base": 74.0299,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30261,
+        "lb": 4,
+        "name": "윈 바리아시옹",
+        "type": "intelligence",
+        "base": 75.957,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30265,
+        "lb": 4,
+        "name": "어드마이어 그루브",
+        "type": "speed",
+        "base": 81.4723,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30257,
+        "lb": 4,
+        "name": "터커 브라인",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "power",
+      "intelligence",
+      "friend"
+    ],
+    "base": 385.7571,
+    "skill_bonus": 0,
+    "naive_card_bonus": 0,
+    "raw_score": 385.7571,
+    "skills": [],
+    "scenario_card": 30257,
+    "scenario_lb": 4,
+    "scenario_min_lb": 3,
+    "coverage": "unreviewed",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-40",
+    "style": 2,
+    "deck": [
+      {
+        "support_id": 30233,
+        "lb": 4,
+        "name": "심볼리 루돌프",
+        "type": "intelligence",
+        "base": 75.3048,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30242,
+        "lb": 4,
+        "name": "아몬드 아이",
+        "type": "speed",
+        "base": 78.1212,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30245,
+        "lb": 4,
+        "name": "보드카",
+        "type": "power",
+        "base": 75.9131,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30256,
+        "lb": 4,
+        "name": "타마모 크로스",
+        "type": "power",
+        "base": 69.8494,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30265,
+        "lb": 4,
+        "name": "어드마이어 그루브",
+        "type": "speed",
+        "base": 81.4723,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30257,
+        "lb": 4,
+        "name": "터커 브라인",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "power",
+      "intelligence",
+      "friend"
+    ],
+    "base": 380.6608,
+    "skill_bonus": 38.45,
+    "naive_card_bonus": 45.35,
+    "raw_score": 419.1108,
+    "skills": [
+      {
+        "skill_id": 203442,
+        "family_id": 203441,
+        "support_id": 30242,
+        "name": "동경을 넘어서",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 8.75
+      },
+      {
+        "skill_id": 203661,
+        "family_id": 203661,
+        "support_id": 30256,
+        "name": "유구주파",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 202551,
+        "family_id": 202551,
+        "support_id": 30256,
+        "name": "신속",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 200361,
+        "family_id": 200361,
+        "support_id": 30242,
+        "name": "한줄기 질풍",
+        "core": false,
+        "raw_points": 8,
+        "points": 6.0
+      },
+      {
+        "skill_id": 201652,
+        "family_id": 201651,
+        "support_id": 30233,
+        "name": "좋은 데에 들어왔어!",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 3.6
+      },
+      {
+        "skill_id": 201611,
+        "family_id": 201611,
+        "support_id": 30233,
+        "name": "꼬리 올리기",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 201112,
+        "family_id": 201112,
+        "support_id": 30245,
+        "name": "중거리 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 201102,
+        "family_id": 201102,
+        "support_id": 30233,
+        "name": "중거리 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      },
+      {
+        "skill_id": 202742,
+        "family_id": 202741,
+        "support_id": 30242,
+        "name": "품행방정",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 0.6
+      }
+    ],
+    "scenario_card": 30257,
+    "scenario_lb": 4,
+    "scenario_min_lb": 3,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-40",
+    "style": 3,
+    "deck": [
+      {
+        "support_id": 30242,
+        "lb": 4,
+        "name": "아몬드 아이",
+        "type": "speed",
+        "base": 78.1212,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30245,
+        "lb": 4,
+        "name": "보드카",
+        "type": "power",
+        "base": 75.9131,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30256,
+        "lb": 4,
+        "name": "타마모 크로스",
+        "type": "power",
+        "base": 69.8494,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30261,
+        "lb": 4,
+        "name": "윈 바리아시옹",
+        "type": "intelligence",
+        "base": 75.957,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30265,
+        "lb": 4,
+        "name": "어드마이어 그루브",
+        "type": "speed",
+        "base": 81.4723,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30257,
+        "lb": 4,
+        "name": "터커 브라인",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "power",
+      "intelligence",
+      "friend"
+    ],
+    "base": 381.313,
+    "skill_bonus": 60.325,
+    "naive_card_bonus": 60.62,
+    "raw_score": 441.638,
+    "skills": [
+      {
+        "skill_id": 203831,
+        "family_id": 203831,
+        "support_id": 30265,
+        "name": "천부적인 재능",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 203322,
+        "family_id": 203322,
+        "support_id": 30265,
+        "name": "달려 내려가기",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 6.125
+      },
+      {
+        "skill_id": 203661,
+        "family_id": 203661,
+        "support_id": 30256,
+        "name": "유구주파",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 202551,
+        "family_id": 202551,
+        "support_id": 30256,
+        "name": "신속",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 200361,
+        "family_id": 200361,
+        "support_id": 30242,
+        "name": "한줄기 질풍",
+        "core": false,
+        "raw_points": 8,
+        "points": 6.0
+      },
+      {
+        "skill_id": 203502,
+        "family_id": 203501,
+        "support_id": 30261,
+        "name": "비할 바 없는",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 3.0
+      },
+      {
+        "skill_id": 201611,
+        "family_id": 201611,
+        "support_id": 30242,
+        "name": "꼬리 올리기",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 201392,
+        "family_id": 201392,
+        "support_id": 30245,
+        "name": "선입 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 201382,
+        "family_id": 201382,
+        "support_id": 30245,
+        "name": "선입 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      },
+      {
+        "skill_id": 201112,
+        "family_id": 201112,
+        "support_id": 30245,
+        "name": "중거리 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      }
+    ],
+    "scenario_card": 30257,
+    "scenario_lb": 4,
+    "scenario_min_lb": 3,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-40",
+    "style": 4,
+    "deck": [
+      {
+        "support_id": 30242,
+        "lb": 4,
+        "name": "아몬드 아이",
+        "type": "speed",
+        "base": 78.1212,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30245,
+        "lb": 4,
+        "name": "보드카",
+        "type": "power",
+        "base": 75.9131,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30256,
+        "lb": 4,
+        "name": "타마모 크로스",
+        "type": "power",
+        "base": 69.8494,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30265,
+        "lb": 4,
+        "name": "어드마이어 그루브",
+        "type": "speed",
+        "base": 81.4723,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30268,
+        "lb": 4,
+        "name": "뒤랑달",
+        "type": "intelligence",
+        "base": 74.9792,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30257,
+        "lb": 4,
+        "name": "터커 브라인",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "power",
+      "intelligence",
+      "friend"
+    ],
+    "base": 380.3352,
+    "skill_bonus": 40.95,
+    "naive_card_bonus": 48.55,
+    "raw_score": 421.2852,
+    "skills": [
+      {
+        "skill_id": 203902,
+        "family_id": 203902,
+        "support_id": 30268,
+        "name": "급강하",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 8.75
+      },
+      {
+        "skill_id": 203661,
+        "family_id": 203661,
+        "support_id": 30256,
+        "name": "유구주파",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 202551,
+        "family_id": 202551,
+        "support_id": 30256,
+        "name": "신속",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 201453,
+        "family_id": 201452,
+        "support_id": 30268,
+        "name": "월영일섬",
+        "core": false,
+        "raw_points": 8,
+        "points": 6.0
+      },
+      {
+        "skill_id": 200361,
+        "family_id": 200361,
+        "support_id": 30242,
+        "name": "한줄기 질풍",
+        "core": false,
+        "raw_points": 8,
+        "points": 6.0
+      },
+      {
+        "skill_id": 202922,
+        "family_id": 202922,
+        "support_id": 30268,
+        "name": "미련 없음",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 201611,
+        "family_id": 201611,
+        "support_id": 30242,
+        "name": "꼬리 올리기",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 201112,
+        "family_id": 201112,
+        "support_id": 30245,
+        "name": "중거리 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      },
+      {
+        "skill_id": 201102,
+        "family_id": 201102,
+        "support_id": 30265,
+        "name": "중거리 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      }
+    ],
+    "scenario_card": 30257,
+    "scenario_lb": 4,
+    "scenario_min_lb": 3,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-41",
+    "style": 1,
+    "deck": [
+      {
+        "support_id": 30245,
+        "lb": 4,
+        "name": "보드카",
+        "type": "power",
+        "base": 68.6037,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30261,
+        "lb": 4,
+        "name": "윈 바리아시옹",
+        "type": "intelligence",
+        "base": 74.9377,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30265,
+        "lb": 4,
+        "name": "어드마이어 그루브",
+        "type": "speed",
+        "base": 80.1619,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30267,
+        "lb": 4,
+        "name": "칼스톤 라이트 오",
+        "type": "speed",
+        "base": 74.195,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30270,
+        "lb": 4,
+        "name": "다이이치 루비",
+        "type": "guts",
+        "base": 72.6208,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30257,
+        "lb": 4,
+        "name": "터커 브라인",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "guts",
+      "intelligence",
+      "friend"
+    ],
+    "base": 370.5191,
+    "skill_bonus": 8.75,
+    "naive_card_bonus": 8.75,
+    "raw_score": 379.2691,
+    "skills": [
+      {
+        "skill_id": 203482,
+        "family_id": 203482,
+        "support_id": 30267,
+        "name": "양보할 수 없는 한 걸음",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 8.75
+      }
+    ],
+    "scenario_card": 30257,
+    "scenario_lb": 4,
+    "scenario_min_lb": 3,
+    "coverage": "legacy_only",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-41",
+    "style": 2,
+    "deck": [
+      {
+        "support_id": 30237,
+        "lb": 4,
+        "name": "카렌짱",
+        "type": "guts",
+        "base": 60.5947,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30242,
+        "lb": 4,
+        "name": "아몬드 아이",
+        "type": "speed",
+        "base": 77.0664,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30245,
+        "lb": 4,
+        "name": "보드카",
+        "type": "power",
+        "base": 68.6037,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30254,
+        "lb": 4,
+        "name": "데어링 하트",
+        "type": "intelligence",
+        "base": 71.0017,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30265,
+        "lb": 4,
+        "name": "어드마이어 그루브",
+        "type": "speed",
+        "base": 80.1619,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30257,
+        "lb": 4,
+        "name": "터커 브라인",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "guts",
+      "intelligence",
+      "friend"
+    ],
+    "base": 357.4284,
+    "skill_bonus": 49.565,
+    "naive_card_bonus": 51.8,
+    "raw_score": 406.9934,
+    "skills": [
+      {
+        "skill_id": 203491,
+        "family_id": 203491,
+        "support_id": 30237,
+        "name": "맞부딪치기",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 201902,
+        "family_id": 201901,
+        "support_id": 30254,
+        "name": "정면 승부",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 6.125
+      },
+      {
+        "skill_id": 200361,
+        "family_id": 200361,
+        "support_id": 30242,
+        "name": "한줄기 질풍",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 201611,
+        "family_id": 201611,
+        "support_id": 30242,
+        "name": "꼬리 올리기",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.8
+      },
+      {
+        "skill_id": 201312,
+        "family_id": 201312,
+        "support_id": 30254,
+        "name": "선행 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.1
+      },
+      {
+        "skill_id": 200972,
+        "family_id": 200972,
+        "support_id": 30237,
+        "name": "단거리 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.1
+      },
+      {
+        "skill_id": 200962,
+        "family_id": 200962,
+        "support_id": 30237,
+        "name": "단거리 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 200331,
+        "family_id": 200331,
+        "support_id": 30242,
+        "name": "호선의 프로페서",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 1.2
+      },
+      {
+        "skill_id": 203042,
+        "family_id": 203041,
+        "support_id": 30254,
+        "name": "가슴의 고동",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.42
+      },
+      {
+        "skill_id": 201591,
+        "family_id": 201591,
+        "support_id": 30242,
+        "name": "우마무스메 애호가",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.42
+      }
+    ],
+    "scenario_card": 30257,
+    "scenario_lb": 4,
+    "scenario_min_lb": 3,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-41",
+    "style": 3,
+    "deck": [
+      {
+        "support_id": 30242,
+        "lb": 4,
+        "name": "아몬드 아이",
+        "type": "speed",
+        "base": 77.0664,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30245,
+        "lb": 4,
+        "name": "보드카",
+        "type": "power",
+        "base": 68.6037,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30265,
+        "lb": 4,
+        "name": "어드마이어 그루브",
+        "type": "speed",
+        "base": 80.1619,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30268,
+        "lb": 4,
+        "name": "뒤랑달",
+        "type": "intelligence",
+        "base": 73.6475,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30270,
+        "lb": 4,
+        "name": "다이이치 루비",
+        "type": "guts",
+        "base": 72.6208,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30257,
+        "lb": 4,
+        "name": "터커 브라인",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "guts",
+      "intelligence",
+      "friend"
+    ],
+    "base": 372.1003,
+    "skill_bonus": 54.845,
+    "naive_card_bonus": 57.47,
+    "raw_score": 426.9453,
+    "skills": [
+      {
+        "skill_id": 202401,
+        "family_id": 202401,
+        "support_id": 30268,
+        "name": "전광석화",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 203452,
+        "family_id": 203452,
+        "support_id": 30270,
+        "name": "터닝 포인트",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 6.125
+      },
+      {
+        "skill_id": 200602,
+        "family_id": 200601,
+        "support_id": 30270,
+        "name": "추월 확정 태세",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 3.5
+      },
+      {
+        "skill_id": 200361,
+        "family_id": 200361,
+        "support_id": 30242,
+        "name": "한줄기 질풍",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 203911,
+        "family_id": 203911,
+        "support_id": 30270,
+        "name": "지보의 반짝임",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 4.8
+      },
+      {
+        "skill_id": 201611,
+        "family_id": 201611,
+        "support_id": 30242,
+        "name": "꼬리 올리기",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.1
+      },
+      {
+        "skill_id": 201392,
+        "family_id": 201392,
+        "support_id": 30245,
+        "name": "선입 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.1
+      },
+      {
+        "skill_id": 201382,
+        "family_id": 201382,
+        "support_id": 30245,
+        "name": "선입 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 200962,
+        "family_id": 200962,
+        "support_id": 30270,
+        "name": "단거리 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 201591,
+        "family_id": 201591,
+        "support_id": 30242,
+        "name": "우마무스메 애호가",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.42
+      }
+    ],
+    "scenario_card": 30257,
+    "scenario_lb": 4,
+    "scenario_min_lb": 3,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-41",
+    "style": 4,
+    "deck": [
+      {
+        "support_id": 30242,
+        "lb": 4,
+        "name": "아몬드 아이",
+        "type": "speed",
+        "base": 77.0664,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30245,
+        "lb": 4,
+        "name": "보드카",
+        "type": "power",
+        "base": 68.6037,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30265,
+        "lb": 4,
+        "name": "어드마이어 그루브",
+        "type": "speed",
+        "base": 80.1619,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30268,
+        "lb": 4,
+        "name": "뒤랑달",
+        "type": "intelligence",
+        "base": 73.6475,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30270,
+        "lb": 4,
+        "name": "다이이치 루비",
+        "type": "guts",
+        "base": 72.6208,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30257,
+        "lb": 4,
+        "name": "터커 브라인",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "guts",
+      "intelligence",
+      "friend"
+    ],
+    "base": 372.1003,
+    "skill_bonus": 49.365,
+    "naive_card_bonus": 52.01,
+    "raw_score": 421.4653,
+    "skills": [
+      {
+        "skill_id": 202401,
+        "family_id": 202401,
+        "support_id": 30268,
+        "name": "전광석화",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 203892,
+        "family_id": 203892,
+        "support_id": 30268,
+        "name": "히트 업",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 6.125
+      },
+      {
+        "skill_id": 200361,
+        "family_id": 200361,
+        "support_id": 30242,
+        "name": "한줄기 질풍",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 201611,
+        "family_id": 201611,
+        "support_id": 30242,
+        "name": "꼬리 올리기",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.8
+      },
+      {
+        "skill_id": 201452,
+        "family_id": 201452,
+        "support_id": 30268,
+        "name": "추입 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.1
+      },
+      {
+        "skill_id": 200962,
+        "family_id": 200962,
+        "support_id": 30270,
+        "name": "단거리 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.1
+      },
+      {
+        "skill_id": 203762,
+        "family_id": 203761,
+        "support_id": 30268,
+        "name": "뒤쫓기",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 1.2
+      },
+      {
+        "skill_id": 203582,
+        "family_id": 203582,
+        "support_id": 30268,
+        "name": "포착",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 1.2
+      },
+      {
+        "skill_id": 203042,
+        "family_id": 203041,
+        "support_id": 30270,
+        "name": "가슴의 고동",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.42
+      },
+      {
+        "skill_id": 202922,
+        "family_id": 202922,
+        "support_id": 30268,
+        "name": "미련 없음",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.42
+      }
+    ],
+    "scenario_card": 30257,
+    "scenario_lb": 4,
+    "scenario_min_lb": 3,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "LoH-13",
+    "style": 1,
+    "deck": [
+      {
+        "support_id": 30210,
+        "lb": 4,
+        "name": "스마트 팔콘",
+        "type": "speed",
+        "base": 68.9133,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30233,
+        "lb": 4,
+        "name": "심볼리 루돌프",
+        "type": "intelligence",
+        "base": 74.5768,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30237,
+        "lb": 4,
+        "name": "카렌짱",
+        "type": "guts",
+        "base": 60.9436,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30275,
+        "lb": 4,
+        "name": "토카이 테이오",
+        "type": "speed",
+        "base": 83.4954,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30277,
+        "lb": 4,
+        "name": "미호노 부르봉",
+        "type": "power",
+        "base": 69.6808,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30276,
+        "lb": 4,
+        "name": "호시나 키요코",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "guts",
+      "intelligence",
+      "friend"
+    ],
+    "base": 357.6099,
+    "skill_bonus": 57.6,
+    "naive_card_bonus": 90.7,
+    "raw_score": 415.2099,
+    "skills": [
+      {
+        "skill_id": 200531,
+        "family_id": 200531,
+        "support_id": 30210,
+        "name": "선수 필승",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 200431,
+        "family_id": 200431,
+        "support_id": 30237,
+        "name": "컨센트레이션",
+        "core": true,
+        "raw_points": 25,
+        "points": 17.5
+      },
+      {
+        "skill_id": 201601,
+        "family_id": 201601,
+        "support_id": 30210,
+        "name": "터다지기",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 3.5
+      },
+      {
+        "skill_id": 201611,
+        "family_id": 201611,
+        "support_id": 30233,
+        "name": "꼬리 올리기",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.8
+      },
+      {
+        "skill_id": 201252,
+        "family_id": 201252,
+        "support_id": 30210,
+        "name": "도주 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.8
+      },
+      {
+        "skill_id": 201242,
+        "family_id": 201242,
+        "support_id": 30210,
+        "name": "도주 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.1
+      },
+      {
+        "skill_id": 203502,
+        "family_id": 203501,
+        "support_id": 30275,
+        "name": "비할 바 없는",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 1.8
+      },
+      {
+        "skill_id": 202552,
+        "family_id": 202551,
+        "support_id": 30233,
+        "name": "쾌속",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.84
+      },
+      {
+        "skill_id": 201591,
+        "family_id": 201591,
+        "support_id": 30233,
+        "name": "우마무스메 애호가",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.84
+      },
+      {
+        "skill_id": 200542,
+        "family_id": 200542,
+        "support_id": 30210,
+        "name": "빠른 걸음",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.42
+      }
+    ],
+    "scenario_card": 30276,
+    "scenario_lb": 4,
+    "scenario_min_lb": 0,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "LoH-13",
+    "style": 2,
+    "deck": [
+      {
+        "support_id": 30233,
+        "lb": 4,
+        "name": "심볼리 루돌프",
+        "type": "intelligence",
+        "base": 74.5768,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30237,
+        "lb": 4,
+        "name": "카렌짱",
+        "type": "guts",
+        "base": 60.9436,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30245,
+        "lb": 4,
+        "name": "보드카",
+        "type": "power",
+        "base": 71.8524,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30265,
+        "lb": 4,
+        "name": "어드마이어 그루브",
+        "type": "speed",
+        "base": 80.7443,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30275,
+        "lb": 4,
+        "name": "토카이 테이오",
+        "type": "speed",
+        "base": 83.4954,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30276,
+        "lb": 4,
+        "name": "호시나 키요코",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "guts",
+      "intelligence",
+      "friend"
+    ],
+    "base": 371.6125,
+    "skill_bonus": 39.24,
+    "naive_card_bonus": 35.52,
+    "raw_score": 410.8525,
+    "skills": [
+      {
+        "skill_id": 200431,
+        "family_id": 200431,
+        "support_id": 30237,
+        "name": "컨센트레이션",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 201312,
+        "family_id": 201312,
+        "support_id": 30275,
+        "name": "선행 직선○",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 4.0
+      },
+      {
+        "skill_id": 201902,
+        "family_id": 201901,
+        "support_id": 30275,
+        "name": "정면 승부",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.8
+      },
+      {
+        "skill_id": 201611,
+        "family_id": 201611,
+        "support_id": 30233,
+        "name": "꼬리 올리기",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.1
+      },
+      {
+        "skill_id": 201322,
+        "family_id": 201322,
+        "support_id": 30275,
+        "name": "선행 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.1
+      },
+      {
+        "skill_id": 203502,
+        "family_id": 203501,
+        "support_id": 30275,
+        "name": "비할 바 없는",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 1.2
+      },
+      {
+        "skill_id": 201651,
+        "family_id": 201651,
+        "support_id": 30233,
+        "name": "슬립 스트림",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 1.2
+      },
+      {
+        "skill_id": 202552,
+        "family_id": 202551,
+        "support_id": 30233,
+        "name": "쾌속",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.42
+      },
+      {
+        "skill_id": 201591,
+        "family_id": 201591,
+        "support_id": 30233,
+        "name": "우마무스메 애호가",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.42
+      }
+    ],
+    "scenario_card": 30276,
+    "scenario_lb": 4,
+    "scenario_min_lb": 0,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "LoH-13",
+    "style": 3,
+    "deck": [
+      {
+        "support_id": 30245,
+        "lb": 4,
+        "name": "보드카",
+        "type": "power",
+        "base": 71.8524,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30261,
+        "lb": 4,
+        "name": "윈 바리아시옹",
+        "type": "intelligence",
+        "base": 75.3907,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30265,
+        "lb": 4,
+        "name": "어드마이어 그루브",
+        "type": "speed",
+        "base": 80.7443,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30270,
+        "lb": 4,
+        "name": "다이이치 루비",
+        "type": "guts",
+        "base": 73.0896,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30275,
+        "lb": 4,
+        "name": "토카이 테이오",
+        "type": "speed",
+        "base": 83.4954,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30276,
+        "lb": 4,
+        "name": "호시나 키요코",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "guts",
+      "intelligence",
+      "friend"
+    ],
+    "base": 384.5724,
+    "skill_bonus": 1.68,
+    "naive_card_bonus": 1.68,
+    "raw_score": 386.2524,
+    "skills": [
+      {
+        "skill_id": 200602,
+        "family_id": 200601,
+        "support_id": 30270,
+        "name": "추월 확정 태세",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 1.68
+      }
+    ],
+    "scenario_card": 30276,
+    "scenario_lb": 4,
+    "scenario_min_lb": 0,
+    "coverage": "legacy_only",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "LoH-13",
+    "style": 4,
+    "deck": [
+      {
+        "support_id": 30245,
+        "lb": 4,
+        "name": "보드카",
+        "type": "power",
+        "base": 71.8524,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30261,
+        "lb": 4,
+        "name": "윈 바리아시옹",
+        "type": "intelligence",
+        "base": 75.3907,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30265,
+        "lb": 4,
+        "name": "어드마이어 그루브",
+        "type": "speed",
+        "base": 80.7443,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30270,
+        "lb": 4,
+        "name": "다이이치 루비",
+        "type": "guts",
+        "base": 73.0896,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30275,
+        "lb": 4,
+        "name": "토카이 테이오",
+        "type": "speed",
+        "base": 83.4954,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30276,
+        "lb": 4,
+        "name": "호시나 키요코",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "guts",
+      "intelligence",
+      "friend"
+    ],
+    "base": 384.5724,
+    "skill_bonus": 0,
+    "naive_card_bonus": 0,
+    "raw_score": 384.5724,
+    "skills": [],
+    "scenario_card": 30276,
+    "scenario_lb": 4,
+    "scenario_min_lb": 0,
+    "coverage": "legacy_only",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-42",
+    "style": 1,
+    "deck": [
+      {
+        "support_id": 30245,
+        "lb": 4,
+        "name": "보드카",
+        "type": "power",
+        "base": 71.8524,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30253,
+        "lb": 4,
+        "name": "라인 크라프트",
+        "type": "speed",
+        "base": 72.1202,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30261,
+        "lb": 4,
+        "name": "윈 바리아시옹",
+        "type": "intelligence",
+        "base": 75.3907,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30271,
+        "lb": 4,
+        "name": "후지 키세키",
+        "type": "guts",
+        "base": 70.5026,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30275,
+        "lb": 4,
+        "name": "토카이 테이오",
+        "type": "speed",
+        "base": 83.4954,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30276,
+        "lb": 4,
+        "name": "호시나 키요코",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "guts",
+      "intelligence",
+      "friend"
+    ],
+    "base": 373.3613,
+    "skill_bonus": 25,
+    "naive_card_bonus": 33.75,
+    "raw_score": 398.3613,
+    "skills": [
+      {
+        "skill_id": 202671,
+        "family_id": 202671,
+        "support_id": 30253,
+        "name": "하이 볼티지",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      }
+    ],
+    "scenario_card": 30276,
+    "scenario_lb": 4,
+    "scenario_min_lb": 0,
+    "coverage": "legacy_only",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-42",
+    "style": 2,
+    "deck": [
+      {
+        "support_id": 30245,
+        "lb": 4,
+        "name": "보드카",
+        "type": "power",
+        "base": 71.8524,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30253,
+        "lb": 4,
+        "name": "라인 크라프트",
+        "type": "speed",
+        "base": 72.1202,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30261,
+        "lb": 4,
+        "name": "윈 바리아시옹",
+        "type": "intelligence",
+        "base": 75.3907,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30271,
+        "lb": 4,
+        "name": "후지 키세키",
+        "type": "guts",
+        "base": 70.5026,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30275,
+        "lb": 4,
+        "name": "토카이 테이오",
+        "type": "speed",
+        "base": 83.4954,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30276,
+        "lb": 4,
+        "name": "호시나 키요코",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "guts",
+      "intelligence",
+      "friend"
+    ],
+    "base": 373.3613,
+    "skill_bonus": 52.045,
+    "naive_card_bonus": 66.32,
+    "raw_score": 425.4063,
+    "skills": [
+      {
+        "skill_id": 202671,
+        "family_id": 202671,
+        "support_id": 30253,
+        "name": "하이 볼티지",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 201902,
+        "family_id": 201901,
+        "support_id": 30271,
+        "name": "정면 승부",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 6.125
+      },
+      {
+        "skill_id": 204001,
+        "family_id": 204001,
+        "support_id": 30275,
+        "name": "迸る気迫",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 201312,
+        "family_id": 201312,
+        "support_id": 30275,
+        "name": "선행 직선○",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 4.0
+      },
+      {
+        "skill_id": 201042,
+        "family_id": 201042,
+        "support_id": 30253,
+        "name": "마일 코너○",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 3.0
+      },
+      {
+        "skill_id": 201322,
+        "family_id": 201322,
+        "support_id": 30275,
+        "name": "선행 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.1
+      },
+      {
+        "skill_id": 201032,
+        "family_id": 201032,
+        "support_id": 30253,
+        "name": "마일 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 200682,
+        "family_id": 200681,
+        "support_id": 30253,
+        "name": "적극책",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 203502,
+        "family_id": 203501,
+        "support_id": 30261,
+        "name": "비할 바 없는",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 0.6
+      },
+      {
+        "skill_id": 202742,
+        "family_id": 202741,
+        "support_id": 30271,
+        "name": "품행방정",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.42
+      }
+    ],
+    "scenario_card": 30276,
+    "scenario_lb": 4,
+    "scenario_min_lb": 0,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-42",
+    "style": 3,
+    "deck": [
+      {
+        "support_id": 30245,
+        "lb": 4,
+        "name": "보드카",
+        "type": "power",
+        "base": 71.8524,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30253,
+        "lb": 4,
+        "name": "라인 크라프트",
+        "type": "speed",
+        "base": 72.1202,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30268,
+        "lb": 4,
+        "name": "뒤랑달",
+        "type": "intelligence",
+        "base": 74.2394,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30270,
+        "lb": 4,
+        "name": "다이이치 루비",
+        "type": "guts",
+        "base": 73.0896,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30275,
+        "lb": 4,
+        "name": "토카이 테이오",
+        "type": "speed",
+        "base": 83.4954,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30276,
+        "lb": 4,
+        "name": "호시나 키요코",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "guts",
+      "intelligence",
+      "friend"
+    ],
+    "base": 374.797,
+    "skill_bonus": 59.04,
+    "naive_card_bonus": 75.23,
+    "raw_score": 433.837,
+    "skills": [
+      {
+        "skill_id": 202671,
+        "family_id": 202671,
+        "support_id": 30253,
+        "name": "하이 볼티지",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 202401,
+        "family_id": 202401,
+        "support_id": 30268,
+        "name": "전광석화",
+        "core": true,
+        "raw_points": 25,
+        "points": 17.5
+      },
+      {
+        "skill_id": 200602,
+        "family_id": 200601,
+        "support_id": 30270,
+        "name": "추월 확정 태세",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 3.5
+      },
+      {
+        "skill_id": 201042,
+        "family_id": 201042,
+        "support_id": 30253,
+        "name": "마일 코너○",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 4.0
+      },
+      {
+        "skill_id": 201392,
+        "family_id": 201392,
+        "support_id": 30245,
+        "name": "선입 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.8
+      },
+      {
+        "skill_id": 201382,
+        "family_id": 201382,
+        "support_id": 30245,
+        "name": "선입 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.1
+      },
+      {
+        "skill_id": 201032,
+        "family_id": 201032,
+        "support_id": 30253,
+        "name": "마일 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.1
+      },
+      {
+        "skill_id": 203502,
+        "family_id": 203501,
+        "support_id": 30275,
+        "name": "비할 바 없는",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 1.2
+      },
+      {
+        "skill_id": 200362,
+        "family_id": 200361,
+        "support_id": 30268,
+        "name": "직선 달인",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.84
+      }
+    ],
+    "scenario_card": 30276,
+    "scenario_lb": 4,
+    "scenario_min_lb": 0,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-42",
+    "style": 4,
+    "deck": [
+      {
+        "support_id": 30245,
+        "lb": 4,
+        "name": "보드카",
+        "type": "power",
+        "base": 71.8524,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30253,
+        "lb": 4,
+        "name": "라인 크라프트",
+        "type": "speed",
+        "base": 72.1202,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30256,
+        "lb": 4,
+        "name": "타마모 크로스",
+        "type": "power",
+        "base": 65.8842,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30268,
+        "lb": 4,
+        "name": "뒤랑달",
+        "type": "intelligence",
+        "base": 74.2394,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30275,
+        "lb": 4,
+        "name": "토카이 테이오",
+        "type": "speed",
+        "base": 83.4954,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30276,
+        "lb": 4,
+        "name": "호시나 키요코",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "power",
+      "intelligence",
+      "friend"
+    ],
+    "base": 367.5916,
+    "skill_bonus": 64.7,
+    "naive_card_bonus": 70.12,
+    "raw_score": 432.2916,
+    "skills": [
+      {
+        "skill_id": 202671,
+        "family_id": 202671,
+        "support_id": 30253,
+        "name": "하이 볼티지",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 202401,
+        "family_id": 202401,
+        "support_id": 30268,
+        "name": "전광석화",
+        "core": true,
+        "raw_points": 25,
+        "points": 17.5
+      },
+      {
+        "skill_id": 203902,
+        "family_id": 203902,
+        "support_id": 30268,
+        "name": "급강하",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 3.5
+      },
+      {
+        "skill_id": 203361,
+        "family_id": 203361,
+        "support_id": 30256,
+        "name": "진면목",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 4.8
+      },
+      {
+        "skill_id": 202551,
+        "family_id": 202551,
+        "support_id": 30256,
+        "name": "신속",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 4.8
+      },
+      {
+        "skill_id": 201042,
+        "family_id": 201042,
+        "support_id": 30253,
+        "name": "마일 코너○",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 3.0
+      },
+      {
+        "skill_id": 201611,
+        "family_id": 201611,
+        "support_id": 30256,
+        "name": "꼬리 올리기",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.1
+      },
+      {
+        "skill_id": 201452,
+        "family_id": 201452,
+        "support_id": 30268,
+        "name": "추입 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 201032,
+        "family_id": 201032,
+        "support_id": 30253,
+        "name": "마일 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 203582,
+        "family_id": 203582,
+        "support_id": 30268,
+        "name": "포착",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 0.6
+      },
+      {
+        "skill_id": 203502,
+        "family_id": 203501,
+        "support_id": 30275,
+        "name": "비할 바 없는",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 0.6
+      }
+    ],
+    "scenario_card": 30276,
+    "scenario_lb": 4,
+    "scenario_min_lb": 0,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-43",
+    "style": 1,
+    "deck": [
+      {
+        "support_id": 30227,
+        "lb": 4,
+        "name": "다이와 스칼렛",
+        "type": "intelligence",
+        "base": 65.9997,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30245,
+        "lb": 4,
+        "name": "보드카",
+        "type": "power",
+        "base": 81.5982,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30275,
+        "lb": 4,
+        "name": "토카이 테이오",
+        "type": "speed",
+        "base": 85.7065,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30279,
+        "lb": 4,
+        "name": "페노메노",
+        "type": "stamina",
+        "base": 86.9583,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30282,
+        "lb": 4,
+        "name": "에어 그루브",
+        "type": "speed",
+        "base": 88.7433,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30276,
+        "lb": 4,
+        "name": "호시나 키요코",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "stamina",
+      "power",
+      "intelligence",
+      "friend"
+    ],
+    "base": 409.006,
+    "skill_bonus": 35.205,
+    "naive_card_bonus": 29.08,
+    "raw_score": 444.211,
+    "skills": [
+      {
+        "skill_id": 202821,
+        "family_id": 202821,
+        "support_id": 30227,
+        "name": "만리일공",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 202822,
+        "family_id": 202822,
+        "support_id": 30227,
+        "name": "망설임 없음",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 6.125
+      },
+      {
+        "skill_id": 200492,
+        "family_id": 200492,
+        "support_id": 30245,
+        "name": "뒤처지기 방지",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 2.4
+      },
+      {
+        "skill_id": 203262,
+        "family_id": 203262,
+        "support_id": 30227,
+        "name": "각오를 굳히고",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 1.68
+      }
+    ],
+    "scenario_card": 30276,
+    "scenario_lb": 4,
+    "scenario_min_lb": 0,
+    "coverage": "legacy_only",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-43",
+    "style": 2,
+    "deck": [
+      {
+        "support_id": 30261,
+        "lb": 4,
+        "name": "윈 바리아시옹",
+        "type": "intelligence",
+        "base": 76.7498,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30275,
+        "lb": 4,
+        "name": "토카이 테이오",
+        "type": "speed",
+        "base": 85.7065,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30279,
+        "lb": 4,
+        "name": "페노메노",
+        "type": "stamina",
+        "base": 86.9583,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30282,
+        "lb": 4,
+        "name": "에어 그루브",
+        "type": "speed",
+        "base": 88.7433,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30283,
+        "lb": 4,
+        "name": "파인 모션",
+        "type": "power",
+        "base": 82.9856,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30276,
+        "lb": 4,
+        "name": "호시나 키요코",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "stamina",
+      "power",
+      "intelligence",
+      "friend"
+    ],
+    "base": 421.1435,
+    "skill_bonus": 66.325,
+    "naive_card_bonus": 87.13,
+    "raw_score": 487.4685,
+    "skills": [
+      {
+        "skill_id": 203731,
+        "family_id": 203731,
+        "support_id": 30261,
+        "name": "에네르기슈",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 203712,
+        "family_id": 203711,
+        "support_id": 30275,
+        "name": "용기 있는 한 걸음",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 6.125
+      },
+      {
+        "skill_id": 202482,
+        "family_id": 202481,
+        "support_id": 30279,
+        "name": "진가 발휘",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 3.5
+      },
+      {
+        "skill_id": 204001,
+        "family_id": 204001,
+        "support_id": 30275,
+        "name": "迸る気迫",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 202771,
+        "family_id": 202771,
+        "support_id": 30279,
+        "name": "일점집중",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 201662,
+        "family_id": 201661,
+        "support_id": 30276,
+        "name": "먼저 갑니다!",
+        "core": false,
+        "raw_points": 8,
+        "points": 6.0
+      },
+      {
+        "skill_id": 202761,
+        "family_id": 202761,
+        "support_id": 30283,
+        "name": "날려 버려!",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 3.6
+      },
+      {
+        "skill_id": 200751,
+        "family_id": 200751,
+        "support_id": 30261,
+        "name": "내적 체험",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 2.4
+      },
+      {
+        "skill_id": 201312,
+        "family_id": 201312,
+        "support_id": 30275,
+        "name": "선행 직선○",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 2.0
+      },
+      {
+        "skill_id": 201182,
+        "family_id": 201182,
+        "support_id": 30261,
+        "name": "장거리 코너○",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 1.0
+      },
+      {
+        "skill_id": 201322,
+        "family_id": 201322,
+        "support_id": 30275,
+        "name": "선행 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      }
+    ],
+    "scenario_card": 30276,
+    "scenario_lb": 4,
+    "scenario_min_lb": 0,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-43",
+    "style": 3,
+    "deck": [
+      {
+        "support_id": 30242,
+        "lb": 4,
+        "name": "아몬드 아이",
+        "type": "speed",
+        "base": 78.9417,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30261,
+        "lb": 4,
+        "name": "윈 바리아시옹",
+        "type": "intelligence",
+        "base": 76.7498,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30279,
+        "lb": 4,
+        "name": "페노메노",
+        "type": "stamina",
+        "base": 86.9583,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30281,
+        "lb": 4,
+        "name": "이나리 원",
+        "type": "stamina",
+        "base": 76.3413,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30282,
+        "lb": 4,
+        "name": "에어 그루브",
+        "type": "speed",
+        "base": 88.7433,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30276,
+        "lb": 4,
+        "name": "호시나 키요코",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "stamina",
+      "stamina",
+      "intelligence",
+      "friend"
+    ],
+    "base": 407.7344,
+    "skill_bonus": 60.425,
+    "naive_card_bonus": 64.85,
+    "raw_score": 468.1594,
+    "skills": [
+      {
+        "skill_id": 202421,
+        "family_id": 202421,
+        "support_id": 30281,
+        "name": "무아몽중",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 204022,
+        "family_id": 204022,
+        "support_id": 30281,
+        "name": "ここ一番",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 6.125
+      },
+      {
+        "skill_id": 201591,
+        "family_id": 201591,
+        "support_id": 30242,
+        "name": "우마무스메 애호가",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 3.5
+      },
+      {
+        "skill_id": 203731,
+        "family_id": 203731,
+        "support_id": 30261,
+        "name": "에네르기슈",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 201662,
+        "family_id": 201661,
+        "support_id": 30276,
+        "name": "먼저 갑니다!",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 4.8
+      },
+      {
+        "skill_id": 200751,
+        "family_id": 200751,
+        "support_id": 30261,
+        "name": "내적 체험",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 3.6
+      },
+      {
+        "skill_id": 200361,
+        "family_id": 200361,
+        "support_id": 30242,
+        "name": "한줄기 질풍",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 3.6
+      },
+      {
+        "skill_id": 200331,
+        "family_id": 200331,
+        "support_id": 30242,
+        "name": "호선의 프로페서",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 2.4
+      },
+      {
+        "skill_id": 201182,
+        "family_id": 201182,
+        "support_id": 30261,
+        "name": "장거리 코너○",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 2.0
+      },
+      {
+        "skill_id": 201611,
+        "family_id": 201611,
+        "support_id": 30242,
+        "name": "꼬리 올리기",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      },
+      {
+        "skill_id": 201392,
+        "family_id": 201392,
+        "support_id": 30281,
+        "name": "선입 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      }
+    ],
+    "scenario_card": 30276,
+    "scenario_lb": 4,
+    "scenario_min_lb": 0,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-43",
+    "style": 4,
+    "deck": [
+      {
+        "support_id": 30242,
+        "lb": 4,
+        "name": "아몬드 아이",
+        "type": "speed",
+        "base": 78.9417,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30261,
+        "lb": 4,
+        "name": "윈 바리아시옹",
+        "type": "intelligence",
+        "base": 76.7498,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30278,
+        "lb": 4,
+        "name": "골드 쉽",
+        "type": "stamina",
+        "base": 76.8407,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30279,
+        "lb": 4,
+        "name": "페노메노",
+        "type": "stamina",
+        "base": 86.9583,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30282,
+        "lb": 4,
+        "name": "에어 그루브",
+        "type": "speed",
+        "base": 88.7433,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30276,
+        "lb": 4,
+        "name": "호시나 키요코",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "stamina",
+      "stamina",
+      "intelligence",
+      "friend"
+    ],
+    "base": 408.2338,
+    "skill_bonus": 54.025,
+    "naive_card_bonus": 63.55,
+    "raw_score": 462.2588,
+    "skills": [
+      {
+        "skill_id": 200641,
+        "family_id": 200641,
+        "support_id": 30278,
+        "name": "육박하는 그림자",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 201591,
+        "family_id": 201591,
+        "support_id": 30242,
+        "name": "우마무스메 애호가",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 6.125
+      },
+      {
+        "skill_id": 203731,
+        "family_id": 203731,
+        "support_id": 30261,
+        "name": "에네르기슈",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 4.8
+      },
+      {
+        "skill_id": 201662,
+        "family_id": 201661,
+        "support_id": 30276,
+        "name": "먼저 갑니다!",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 4.8
+      },
+      {
+        "skill_id": 200751,
+        "family_id": 200751,
+        "support_id": 30261,
+        "name": "내적 체험",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 3.6
+      },
+      {
+        "skill_id": 200361,
+        "family_id": 200361,
+        "support_id": 30242,
+        "name": "한줄기 질풍",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 3.6
+      },
+      {
+        "skill_id": 200331,
+        "family_id": 200331,
+        "support_id": 30242,
+        "name": "호선의 프로페서",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 2.4
+      },
+      {
+        "skill_id": 202972,
+        "family_id": 202972,
+        "support_id": 30278,
+        "name": "기회를 붙잡아",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 2.0
+      },
+      {
+        "skill_id": 201182,
+        "family_id": 201182,
+        "support_id": 30261,
+        "name": "장거리 코너○",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 1.0
+      },
+      {
+        "skill_id": 203582,
+        "family_id": 203582,
+        "support_id": 30278,
+        "name": "포착",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      }
+    ],
+    "scenario_card": 30276,
+    "scenario_lb": 4,
+    "scenario_min_lb": 0,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "LoH-14",
+    "style": 1,
+    "deck": [
+      {
+        "support_id": 30210,
+        "lb": 4,
+        "name": "스마트 팔콘",
+        "type": "speed",
+        "base": 68.9133,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30261,
+        "lb": 4,
+        "name": "윈 바리아시옹",
+        "type": "intelligence",
+        "base": 75.3907,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30277,
+        "lb": 4,
+        "name": "미호노 부르봉",
+        "type": "power",
+        "base": 69.6808,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30282,
+        "lb": 4,
+        "name": "에어 그루브",
+        "type": "speed",
+        "base": 86.847,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30283,
+        "lb": 4,
+        "name": "파인 모션",
+        "type": "power",
+        "base": 75.1206,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30276,
+        "lb": 4,
+        "name": "호시나 키요코",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "power",
+      "intelligence",
+      "friend"
+    ],
+    "base": 375.9524,
+    "skill_bonus": 44.025,
+    "naive_card_bonus": 71.79,
+    "raw_score": 419.9774,
+    "skills": [
+      {
+        "skill_id": 200531,
+        "family_id": 200531,
+        "support_id": 30210,
+        "name": "선수 필승",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 204162,
+        "family_id": 204162,
+        "support_id": 30283,
+        "name": "押しの一手",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 6.125
+      },
+      {
+        "skill_id": 201601,
+        "family_id": 201601,
+        "support_id": 30210,
+        "name": "터다지기",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 3.5
+      },
+      {
+        "skill_id": 201242,
+        "family_id": 201242,
+        "support_id": 30210,
+        "name": "도주 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.8
+      },
+      {
+        "skill_id": 203502,
+        "family_id": 203501,
+        "support_id": 30261,
+        "name": "비할 바 없는",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 2.4
+      },
+      {
+        "skill_id": 202742,
+        "family_id": 202741,
+        "support_id": 30283,
+        "name": "품행방정",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 1.26
+      },
+      {
+        "skill_id": 201272,
+        "family_id": 201271,
+        "support_id": 30210,
+        "name": "선두 프라이드",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 1.26
+      },
+      {
+        "skill_id": 200542,
+        "family_id": 200542,
+        "support_id": 30210,
+        "name": "빠른 걸음",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.84
+      },
+      {
+        "skill_id": 200362,
+        "family_id": 200361,
+        "support_id": 30283,
+        "name": "직선 달인",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.84
+      }
+    ],
+    "scenario_card": 30276,
+    "scenario_lb": 4,
+    "scenario_min_lb": 0,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "LoH-14",
+    "style": 2,
+    "deck": [
+      {
+        "support_id": 30237,
+        "lb": 4,
+        "name": "카렌짱",
+        "type": "guts",
+        "base": 60.9436,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30261,
+        "lb": 4,
+        "name": "윈 바리아시옹",
+        "type": "intelligence",
+        "base": 75.3907,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30275,
+        "lb": 4,
+        "name": "토카이 테이오",
+        "type": "speed",
+        "base": 83.4954,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30282,
+        "lb": 4,
+        "name": "에어 그루브",
+        "type": "speed",
+        "base": 86.847,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30283,
+        "lb": 4,
+        "name": "파인 모션",
+        "type": "power",
+        "base": 75.1206,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30276,
+        "lb": 4,
+        "name": "호시나 키요코",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "guts",
+      "intelligence",
+      "friend"
+    ],
+    "base": 381.7973,
+    "skill_bonus": 60.665,
+    "naive_card_bonus": 69.66,
+    "raw_score": 442.4623,
+    "skills": [
+      {
+        "skill_id": 200431,
+        "family_id": 200431,
+        "support_id": 30237,
+        "name": "컨센트레이션",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 204162,
+        "family_id": 204162,
+        "support_id": 30283,
+        "name": "押しの一手",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 6.125
+      },
+      {
+        "skill_id": 203712,
+        "family_id": 203711,
+        "support_id": 30275,
+        "name": "용기 있는 한 걸음",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 3.5
+      },
+      {
+        "skill_id": 204001,
+        "family_id": 204001,
+        "support_id": 30275,
+        "name": "迸る気迫",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 201662,
+        "family_id": 201661,
+        "support_id": 30276,
+        "name": "먼저 갑니다!",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 202761,
+        "family_id": 202761,
+        "support_id": 30283,
+        "name": "날려 버려!",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 3.6
+      },
+      {
+        "skill_id": 201312,
+        "family_id": 201312,
+        "support_id": 30275,
+        "name": "선행 직선○",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 3.0
+      },
+      {
+        "skill_id": 201322,
+        "family_id": 201322,
+        "support_id": 30275,
+        "name": "선행 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 203502,
+        "family_id": 203501,
+        "support_id": 30261,
+        "name": "비할 바 없는",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 1.2
+      },
+      {
+        "skill_id": 202742,
+        "family_id": 202741,
+        "support_id": 30283,
+        "name": "품행방정",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.42
+      },
+      {
+        "skill_id": 200362,
+        "family_id": 200361,
+        "support_id": 30283,
+        "name": "직선 달인",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.42
+      }
+    ],
+    "scenario_card": 30276,
+    "scenario_lb": 4,
+    "scenario_min_lb": 0,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "LoH-14",
+    "style": 3,
+    "deck": [
+      {
+        "support_id": 30253,
+        "lb": 4,
+        "name": "라인 크라프트",
+        "type": "speed",
+        "base": 72.1202,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30261,
+        "lb": 4,
+        "name": "윈 바리아시옹",
+        "type": "intelligence",
+        "base": 75.3907,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30282,
+        "lb": 4,
+        "name": "에어 그루브",
+        "type": "speed",
+        "base": 86.847,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30283,
+        "lb": 4,
+        "name": "파인 모션",
+        "type": "power",
+        "base": 75.1206,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30287,
+        "lb": 4,
+        "name": "네오 유니버스",
+        "type": "power",
+        "base": 75.7402,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30276,
+        "lb": 4,
+        "name": "호시나 키요코",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "power",
+      "intelligence",
+      "friend"
+    ],
+    "base": 385.2187,
+    "skill_bonus": 40.46,
+    "naive_card_bonus": 42.92,
+    "raw_score": 425.6787,
+    "skills": [
+      {
+        "skill_id": 202671,
+        "family_id": 202671,
+        "support_id": 30253,
+        "name": "하이 볼티지",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 201662,
+        "family_id": 201661,
+        "support_id": 30276,
+        "name": "먼저 갑니다!",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 4.8
+      },
+      {
+        "skill_id": 201042,
+        "family_id": 201042,
+        "support_id": 30253,
+        "name": "마일 코너○",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 4.0
+      },
+      {
+        "skill_id": 201611,
+        "family_id": 201611,
+        "support_id": 30287,
+        "name": "꼬리 올리기",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.1
+      },
+      {
+        "skill_id": 201032,
+        "family_id": 201032,
+        "support_id": 30253,
+        "name": "마일 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.1
+      },
+      {
+        "skill_id": 203502,
+        "family_id": 203501,
+        "support_id": 30261,
+        "name": "비할 바 없는",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 1.2
+      },
+      {
+        "skill_id": 202552,
+        "family_id": 202551,
+        "support_id": 30287,
+        "name": "쾌속",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.84
+      },
+      {
+        "skill_id": 200362,
+        "family_id": 200361,
+        "support_id": 30283,
+        "name": "직선 달인",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.42
+      }
+    ],
+    "scenario_card": 30276,
+    "scenario_lb": 4,
+    "scenario_min_lb": 0,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "LoH-14",
+    "style": 4,
+    "deck": [
+      {
+        "support_id": 30253,
+        "lb": 4,
+        "name": "라인 크라프트",
+        "type": "speed",
+        "base": 72.1202,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30268,
+        "lb": 4,
+        "name": "뒤랑달",
+        "type": "intelligence",
+        "base": 74.2394,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30282,
+        "lb": 4,
+        "name": "에어 그루브",
+        "type": "speed",
+        "base": 86.847,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30283,
+        "lb": 4,
+        "name": "파인 모션",
+        "type": "power",
+        "base": 75.1206,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30287,
+        "lb": 4,
+        "name": "네오 유니버스",
+        "type": "power",
+        "base": 75.7402,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30276,
+        "lb": 4,
+        "name": "호시나 키요코",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "power",
+      "intelligence",
+      "friend"
+    ],
+    "base": 384.0674,
+    "skill_bonus": 47.62,
+    "naive_card_bonus": 52.53,
+    "raw_score": 431.6874,
+    "skills": [
+      {
+        "skill_id": 202671,
+        "family_id": 202671,
+        "support_id": 30253,
+        "name": "하이 볼티지",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 201453,
+        "family_id": 201452,
+        "support_id": 30268,
+        "name": "월영일섬",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 201662,
+        "family_id": 201661,
+        "support_id": 30276,
+        "name": "먼저 갑니다!",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 4.8
+      },
+      {
+        "skill_id": 203362,
+        "family_id": 203361,
+        "support_id": 30287,
+        "name": "한 걸음씩 앞으로",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 3.0
+      },
+      {
+        "skill_id": 201042,
+        "family_id": 201042,
+        "support_id": 30253,
+        "name": "마일 코너○",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 3.0
+      },
+      {
+        "skill_id": 201611,
+        "family_id": 201611,
+        "support_id": 30287,
+        "name": "꼬리 올리기",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 201032,
+        "family_id": 201032,
+        "support_id": 30253,
+        "name": "마일 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 203582,
+        "family_id": 203582,
+        "support_id": 30268,
+        "name": "포착",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 0.6
+      },
+      {
+        "skill_id": 202922,
+        "family_id": 202922,
+        "support_id": 30268,
+        "name": "미련 없음",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.42
+      }
+    ],
+    "scenario_card": 30276,
+    "scenario_lb": 4,
+    "scenario_min_lb": 0,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-44",
+    "style": 1,
+    "deck": [
+      {
+        "support_id": 30245,
+        "lb": 4,
+        "name": "보드카",
+        "type": "power",
+        "base": 75.9131,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30275,
+        "lb": 4,
+        "name": "토카이 테이오",
+        "type": "speed",
+        "base": 84.4167,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30279,
+        "lb": 4,
+        "name": "페노메노",
+        "type": "stamina",
+        "base": 75.5935,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30282,
+        "lb": 4,
+        "name": "에어 그루브",
+        "type": "speed",
+        "base": 87.6371,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30289,
+        "lb": 4,
+        "name": "포에버 영",
+        "type": "intelligence",
+        "base": 81.4087,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30290,
+        "lb": 4,
+        "name": "카지노 드라이브",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "stamina",
+      "power",
+      "intelligence",
+      "friend"
+    ],
+    "base": 404.9691,
+    "skill_bonus": 12.5,
+    "naive_card_bonus": 21.25,
+    "raw_score": 417.4691,
+    "skills": [
+      {
+        "skill_id": 200492,
+        "family_id": 200492,
+        "support_id": 30245,
+        "name": "뒤처지기 방지",
+        "core": true,
+        "raw_points": 12.5,
+        "points": 12.5
+      }
+    ],
+    "scenario_card": 30290,
+    "scenario_lb": 4,
+    "scenario_min_lb": 4,
+    "coverage": "legacy_only",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-44",
+    "style": 2,
+    "deck": [
+      {
+        "support_id": 30275,
+        "lb": 4,
+        "name": "토카이 테이오",
+        "type": "speed",
+        "base": 84.4167,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30279,
+        "lb": 4,
+        "name": "페노메노",
+        "type": "stamina",
+        "base": 75.5935,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30282,
+        "lb": 4,
+        "name": "에어 그루브",
+        "type": "speed",
+        "base": 87.6371,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30287,
+        "lb": 4,
+        "name": "네오 유니버스",
+        "type": "power",
+        "base": 79.8549,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30289,
+        "lb": 4,
+        "name": "포에버 영",
+        "type": "intelligence",
+        "base": 81.4087,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30290,
+        "lb": 4,
+        "name": "카지노 드라이브",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "stamina",
+      "power",
+      "intelligence",
+      "friend"
+    ],
+    "base": 408.9109,
+    "skill_bonus": 39.75,
+    "naive_card_bonus": 62.74,
+    "raw_score": 448.6609,
+    "skills": [
+      {
+        "skill_id": 203712,
+        "family_id": 203711,
+        "support_id": 30275,
+        "name": "용기 있는 한 걸음",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 8.75
+      },
+      {
+        "skill_id": 203441,
+        "family_id": 203441,
+        "support_id": 30275,
+        "name": "꿈의 무대로",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 203141,
+        "family_id": 203141,
+        "support_id": 30287,
+        "name": "영리청징",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 201612,
+        "family_id": 201611,
+        "support_id": 30289,
+        "name": "꼬리 솟구쳐 오르기",
+        "core": false,
+        "raw_points": 8,
+        "points": 6.0
+      },
+      {
+        "skill_id": 204031,
+        "family_id": 204031,
+        "support_id": 30282,
+        "name": "千鍛万錬",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 3.6
+      },
+      {
+        "skill_id": 201591,
+        "family_id": 201591,
+        "support_id": 30290,
+        "name": "우마무스메 애호가",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 2.0
+      },
+      {
+        "skill_id": 201312,
+        "family_id": 201312,
+        "support_id": 30275,
+        "name": "선행 직선○",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 2.0
+      },
+      {
+        "skill_id": 204012,
+        "family_id": 204012,
+        "support_id": 30279,
+        "name": "力業",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      },
+      {
+        "skill_id": 204002,
+        "family_id": 204001,
+        "support_id": 30275,
+        "name": "意地っ張り",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      }
+    ],
+    "scenario_card": 30290,
+    "scenario_lb": 4,
+    "scenario_min_lb": 4,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-44",
+    "style": 3,
+    "deck": [
+      {
+        "support_id": 30265,
+        "lb": 4,
+        "name": "어드마이어 그루브",
+        "type": "speed",
+        "base": 81.4723,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30279,
+        "lb": 4,
+        "name": "페노메노",
+        "type": "stamina",
+        "base": 75.5935,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30282,
+        "lb": 4,
+        "name": "에어 그루브",
+        "type": "speed",
+        "base": 87.6371,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30287,
+        "lb": 4,
+        "name": "네오 유니버스",
+        "type": "power",
+        "base": 79.8549,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30289,
+        "lb": 4,
+        "name": "포에버 영",
+        "type": "intelligence",
+        "base": 81.4087,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30290,
+        "lb": 4,
+        "name": "카지노 드라이브",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "stamina",
+      "power",
+      "intelligence",
+      "friend"
+    ],
+    "base": 405.9665,
+    "skill_bonus": 51.7,
+    "naive_card_bonus": 62.62,
+    "raw_score": 457.6665,
+    "skills": [
+      {
+        "skill_id": 203831,
+        "family_id": 203831,
+        "support_id": 30265,
+        "name": "천부적인 재능",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 203141,
+        "family_id": 203141,
+        "support_id": 30287,
+        "name": "영리청징",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 201612,
+        "family_id": 201611,
+        "support_id": 30289,
+        "name": "꼬리 솟구쳐 오르기",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 204031,
+        "family_id": 204031,
+        "support_id": 30282,
+        "name": "千鍛万錬",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 3.6
+      },
+      {
+        "skill_id": 201591,
+        "family_id": 201591,
+        "support_id": 30290,
+        "name": "우마무스메 애호가",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 3.0
+      },
+      {
+        "skill_id": 201112,
+        "family_id": 201112,
+        "support_id": 30265,
+        "name": "중거리 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 201102,
+        "family_id": 201102,
+        "support_id": 30265,
+        "name": "중거리 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 200492,
+        "family_id": 200492,
+        "support_id": 30289,
+        "name": "뒤처지기 방지",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      },
+      {
+        "skill_id": 201651,
+        "family_id": 201651,
+        "support_id": 30290,
+        "name": "슬립 스트림",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 0.6
+      }
+    ],
+    "scenario_card": 30290,
+    "scenario_lb": 4,
+    "scenario_min_lb": 4,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-44",
+    "style": 4,
+    "deck": [
+      {
+        "support_id": 30275,
+        "lb": 4,
+        "name": "토카이 테이오",
+        "type": "speed",
+        "base": 84.4167,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30278,
+        "lb": 4,
+        "name": "골드 쉽",
+        "type": "stamina",
+        "base": 66.3581,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30282,
+        "lb": 4,
+        "name": "에어 그루브",
+        "type": "speed",
+        "base": 87.6371,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30287,
+        "lb": 4,
+        "name": "네오 유니버스",
+        "type": "power",
+        "base": 79.8549,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30289,
+        "lb": 4,
+        "name": "포에버 영",
+        "type": "intelligence",
+        "base": 81.4087,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30290,
+        "lb": 4,
+        "name": "카지노 드라이브",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "stamina",
+      "power",
+      "intelligence",
+      "friend"
+    ],
+    "base": 399.6755,
+    "skill_bonus": 51.8,
+    "naive_card_bonus": 64.04,
+    "raw_score": 451.4755,
+    "skills": [
+      {
+        "skill_id": 200641,
+        "family_id": 200641,
+        "support_id": 30278,
+        "name": "육박하는 그림자",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 203141,
+        "family_id": 203141,
+        "support_id": 30287,
+        "name": "영리청징",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 201612,
+        "family_id": 201611,
+        "support_id": 30289,
+        "name": "꼬리 솟구쳐 오르기",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 204031,
+        "family_id": 204031,
+        "support_id": 30282,
+        "name": "千鍛万錬",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 3.6
+      },
+      {
+        "skill_id": 201591,
+        "family_id": 201591,
+        "support_id": 30290,
+        "name": "우마무스메 애호가",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 3.0
+      },
+      {
+        "skill_id": 203582,
+        "family_id": 203582,
+        "support_id": 30278,
+        "name": "포착",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 201452,
+        "family_id": 201452,
+        "support_id": 30278,
+        "name": "추입 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 201112,
+        "family_id": 201112,
+        "support_id": 30282,
+        "name": "중거리 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      },
+      {
+        "skill_id": 201102,
+        "family_id": 201102,
+        "support_id": 30282,
+        "name": "중거리 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      }
+    ],
+    "scenario_card": 30290,
+    "scenario_lb": 4,
+    "scenario_min_lb": 4,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-45",
+    "style": 1,
+    "deck": [
+      {
+        "support_id": 30264,
+        "lb": 4,
+        "name": "스테이 골드",
+        "type": "guts",
+        "base": 68.417,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30275,
+        "lb": 4,
+        "name": "토카이 테이오",
+        "type": "speed",
+        "base": 84.4167,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30277,
+        "lb": 4,
+        "name": "미호노 부르봉",
+        "type": "power",
+        "base": 73.9098,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30282,
+        "lb": 4,
+        "name": "에어 그루브",
+        "type": "speed",
+        "base": 87.6371,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30289,
+        "lb": 4,
+        "name": "포에버 영",
+        "type": "intelligence",
+        "base": 81.4087,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30290,
+        "lb": 4,
+        "name": "카지노 드라이브",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "guts",
+      "intelligence",
+      "friend"
+    ],
+    "base": 395.7893,
+    "skill_bonus": 58.525,
+    "naive_card_bonus": 79.08,
+    "raw_score": 454.3143,
+    "skills": [
+      {
+        "skill_id": 200531,
+        "family_id": 200531,
+        "support_id": 30277,
+        "name": "선수 필승",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 201601,
+        "family_id": 201601,
+        "support_id": 30264,
+        "name": "터다지기",
+        "core": true,
+        "raw_points": 8.75,
+        "points": 6.125
+      },
+      {
+        "skill_id": 203861,
+        "family_id": 203861,
+        "support_id": 30264,
+        "name": "자유분방",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 201612,
+        "family_id": 201611,
+        "support_id": 30289,
+        "name": "꼬리 솟구쳐 오르기",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 204031,
+        "family_id": 204031,
+        "support_id": 30282,
+        "name": "千鍛万錬",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 3.6
+      },
+      {
+        "skill_id": 202721,
+        "family_id": 202721,
+        "support_id": 30264,
+        "name": "네버 기브 업",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 3.6
+      },
+      {
+        "skill_id": 201252,
+        "family_id": 201252,
+        "support_id": 30277,
+        "name": "도주 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 201242,
+        "family_id": 201242,
+        "support_id": 30277,
+        "name": "도주 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 201112,
+        "family_id": 201112,
+        "support_id": 30282,
+        "name": "중거리 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      },
+      {
+        "skill_id": 201102,
+        "family_id": 201102,
+        "support_id": 30282,
+        "name": "중거리 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      }
+    ],
+    "scenario_card": 30290,
+    "scenario_lb": 4,
+    "scenario_min_lb": 4,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-45",
+    "style": 2,
+    "deck": [
+      {
+        "support_id": 30275,
+        "lb": 4,
+        "name": "토카이 테이오",
+        "type": "speed",
+        "base": 84.4167,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30282,
+        "lb": 4,
+        "name": "에어 그루브",
+        "type": "speed",
+        "base": 87.6371,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30287,
+        "lb": 4,
+        "name": "네오 유니버스",
+        "type": "power",
+        "base": 79.8549,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30289,
+        "lb": 4,
+        "name": "포에버 영",
+        "type": "intelligence",
+        "base": 81.4087,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30296,
+        "lb": 4,
+        "name": "애스턴 마짱",
+        "type": "guts",
+        "base": 80.5076,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30290,
+        "lb": 4,
+        "name": "카지노 드라이브",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "guts",
+      "intelligence",
+      "friend"
+    ],
+    "base": 413.825,
+    "skill_bonus": 51.8,
+    "naive_card_bonus": 60.32,
+    "raw_score": 465.625,
+    "skills": [
+      {
+        "skill_id": 203441,
+        "family_id": 203441,
+        "support_id": 30275,
+        "name": "꿈의 무대로",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 203141,
+        "family_id": 203141,
+        "support_id": 30287,
+        "name": "영리청징",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 201612,
+        "family_id": 201611,
+        "support_id": 30289,
+        "name": "꼬리 솟구쳐 오르기",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 204031,
+        "family_id": 204031,
+        "support_id": 30282,
+        "name": "千鍛万錬",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 3.6
+      },
+      {
+        "skill_id": 201312,
+        "family_id": 201312,
+        "support_id": 30275,
+        "name": "선행 직선○",
+        "core": false,
+        "raw_points": 4.0,
+        "points": 3.0
+      },
+      {
+        "skill_id": 204002,
+        "family_id": 204001,
+        "support_id": 30275,
+        "name": "意地っ張り",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 202952,
+        "family_id": 202952,
+        "support_id": 30289,
+        "name": "파이오니어",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 201322,
+        "family_id": 201322,
+        "support_id": 30275,
+        "name": "선행 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      },
+      {
+        "skill_id": 201112,
+        "family_id": 201112,
+        "support_id": 30282,
+        "name": "중거리 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 0.7
+      }
+    ],
+    "scenario_card": 30290,
+    "scenario_lb": 4,
+    "scenario_min_lb": 4,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-45",
+    "style": 3,
+    "deck": [
+      {
+        "support_id": 30265,
+        "lb": 4,
+        "name": "어드마이어 그루브",
+        "type": "speed",
+        "base": 81.4723,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30282,
+        "lb": 4,
+        "name": "에어 그루브",
+        "type": "speed",
+        "base": 87.6371,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30287,
+        "lb": 4,
+        "name": "네오 유니버스",
+        "type": "power",
+        "base": 79.8549,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30289,
+        "lb": 4,
+        "name": "포에버 영",
+        "type": "intelligence",
+        "base": 81.4087,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30296,
+        "lb": 4,
+        "name": "애스턴 마짱",
+        "type": "guts",
+        "base": 80.5076,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30290,
+        "lb": 4,
+        "name": "카지노 드라이브",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "guts",
+      "intelligence",
+      "friend"
+    ],
+    "base": 410.8806,
+    "skill_bonus": 50.52,
+    "naive_card_bonus": 56.7,
+    "raw_score": 461.4006,
+    "skills": [
+      {
+        "skill_id": 203831,
+        "family_id": 203831,
+        "support_id": 30265,
+        "name": "천부적인 재능",
+        "core": true,
+        "raw_points": 25,
+        "points": 25
+      },
+      {
+        "skill_id": 203141,
+        "family_id": 203141,
+        "support_id": 30287,
+        "name": "영리청징",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 202831,
+        "family_id": 202831,
+        "support_id": 30289,
+        "name": "콜&리스폰스",
+        "core": false,
+        "raw_points": 8,
+        "points": 8
+      },
+      {
+        "skill_id": 204031,
+        "family_id": 204031,
+        "support_id": 30282,
+        "name": "千鍛万錬",
+        "core": false,
+        "raw_points": 4.8,
+        "points": 3.6
+      },
+      {
+        "skill_id": 201611,
+        "family_id": 201611,
+        "support_id": 30287,
+        "name": "꼬리 올리기",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 2.1
+      },
+      {
+        "skill_id": 201112,
+        "family_id": 201112,
+        "support_id": 30265,
+        "name": "중거리 코너○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 201102,
+        "family_id": 201102,
+        "support_id": 30265,
+        "name": "중거리 직선○",
+        "core": false,
+        "raw_points": 2.8,
+        "points": 1.4
+      },
+      {
+        "skill_id": 203982,
+        "family_id": 203982,
+        "support_id": 30289,
+        "name": "바이탈리티",
+        "core": false,
+        "raw_points": 2.4,
+        "points": 0.6
+      },
+      {
+        "skill_id": 203502,
+        "family_id": 203501,
+        "support_id": 30289,
+        "name": "비할 바 없는",
+        "core": false,
+        "raw_points": 1.68,
+        "points": 0.42
+      }
+    ],
+    "scenario_card": 30290,
+    "scenario_lb": 4,
+    "scenario_min_lb": 4,
+    "coverage": "reviewed_partial",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  },
+  {
+    "event_id": "CM-45",
+    "style": 4,
+    "deck": [
+      {
+        "support_id": 30275,
+        "lb": 4,
+        "name": "토카이 테이오",
+        "type": "speed",
+        "base": 84.4167,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30282,
+        "lb": 4,
+        "name": "에어 그루브",
+        "type": "speed",
+        "base": 87.6371,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30287,
+        "lb": 4,
+        "name": "네오 유니버스",
+        "type": "power",
+        "base": 79.8549,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30289,
+        "lb": 4,
+        "name": "포에버 영",
+        "type": "intelligence",
+        "base": 81.4087,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30296,
+        "lb": 4,
+        "name": "애스턴 마짱",
+        "type": "guts",
+        "base": 80.5076,
+        "status": "benchmark"
+      },
+      {
+        "support_id": 30290,
+        "lb": 4,
+        "name": "카지노 드라이브",
+        "type": "friend",
+        "base": null,
+        "status": "scenario_required"
+      }
+    ],
+    "archetype": [
+      "speed",
+      "speed",
+      "power",
+      "guts",
+      "intelligence",
+      "friend"
+    ],
+    "base": 413.825,
+    "skill_bonus": 0,
+    "naive_card_bonus": 0,
+    "raw_score": 413.825,
+    "skills": [],
+    "scenario_card": 30290,
+    "scenario_lb": 4,
+    "scenario_min_lb": 4,
+    "coverage": "unreviewed",
+    "provisional": false,
+    "reference_kind": "best found: beam shortlist + reconstructed guide decks",
+    "relative_score": 100.0
+  }
+]

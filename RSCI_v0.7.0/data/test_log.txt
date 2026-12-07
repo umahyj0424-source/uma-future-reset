@@ -1,0 +1,17 @@
+test_deck_condition (__main__.DeckTest.test_deck_condition) ... ok
+test_duplicate_card (__main__.DeckTest.test_duplicate_card) ... ok
+test_duplicate_character (__main__.DeckTest.test_duplicate_character) ... ok
+test_friend_lb (__main__.DeckTest.test_friend_lb) ... ok
+test_gold_options (__main__.DeckTest.test_gold_options) ... ok
+test_lower_lb (__main__.DeckTest.test_lower_lb) ... ok
+test_owned_skill (__main__.DeckTest.test_owned_skill) ... ok
+test_reference (__main__.DeckTest.test_reference) ... ok
+test_release (__main__.DeckTest.test_release) ... ok
+test_skill_family (__main__.DeckTest.test_skill_family) ... ok
+test_trainee (__main__.DeckTest.test_trainee) ... ok
+test_unsupported_shape (__main__.DeckTest.test_unsupported_shape) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.098s
+
+OK

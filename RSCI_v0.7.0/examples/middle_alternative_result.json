@@ -1,0 +1,159 @@
+{
+  "event_id": "CM-40",
+  "style": 2,
+  "deck": [
+    {
+      "support_id": 30242,
+      "lb": 4,
+      "name": "아몬드 아이",
+      "type": "speed",
+      "base": 78.1212,
+      "status": "benchmark"
+    },
+    {
+      "support_id": 30256,
+      "lb": 4,
+      "name": "타마모 크로스",
+      "type": "power",
+      "base": 69.8494,
+      "status": "benchmark"
+    },
+    {
+      "support_id": 30234,
+      "lb": 4,
+      "name": "메지로 아르당",
+      "type": "power",
+      "base": 71.004,
+      "status": "benchmark"
+    },
+    {
+      "support_id": 30264,
+      "lb": 4,
+      "name": "스테이 골드",
+      "type": "guts",
+      "base": 68.417,
+      "status": "benchmark"
+    },
+    {
+      "support_id": 30172,
+      "lb": 4,
+      "name": "메지로 맥퀸",
+      "type": "intelligence",
+      "base": 66.1247,
+      "status": "benchmark"
+    },
+    {
+      "support_id": 30257,
+      "lb": 4,
+      "name": "터커 브라인",
+      "type": "friend",
+      "base": null,
+      "status": "scenario_required"
+    }
+  ],
+  "archetype": [
+    "speed",
+    "power",
+    "power",
+    "guts",
+    "intelligence",
+    "friend"
+  ],
+  "base": 353.5163,
+  "skill_bonus": 45.05,
+  "naive_card_bonus": 66.51,
+  "raw_score": 398.5663,
+  "skills": [
+    {
+      "skill_id": 203442,
+      "family_id": 203441,
+      "support_id": 30234,
+      "name": "동경을 넘어서",
+      "core": true,
+      "raw_points": 8.75,
+      "points": 8.75
+    },
+    {
+      "skill_id": 203861,
+      "family_id": 203861,
+      "support_id": 30264,
+      "name": "자유분방",
+      "core": false,
+      "raw_points": 8,
+      "points": 8
+    },
+    {
+      "skill_id": 203661,
+      "family_id": 203661,
+      "support_id": 30256,
+      "name": "유구주파",
+      "core": false,
+      "raw_points": 8,
+      "points": 8
+    },
+    {
+      "skill_id": 202721,
+      "family_id": 202721,
+      "support_id": 30264,
+      "name": "네버 기브 업",
+      "core": false,
+      "raw_points": 8,
+      "points": 6.0
+    },
+    {
+      "skill_id": 202551,
+      "family_id": 202551,
+      "support_id": 30256,
+      "name": "신속",
+      "core": false,
+      "raw_points": 8,
+      "points": 6.0
+    },
+    {
+      "skill_id": 200361,
+      "family_id": 200361,
+      "support_id": 30242,
+      "name": "한줄기 질풍",
+      "core": false,
+      "raw_points": 8,
+      "points": 4.0
+    },
+    {
+      "skill_id": 202761,
+      "family_id": 202761,
+      "support_id": 30172,
+      "name": "날려 버려!",
+      "core": false,
+      "raw_points": 4.8,
+      "points": 2.4
+    },
+    {
+      "skill_id": 202741,
+      "family_id": 202741,
+      "support_id": 30234,
+      "name": "완전무결",
+      "core": false,
+      "raw_points": 4.8,
+      "points": 1.2
+    },
+    {
+      "skill_id": 201611,
+      "family_id": 201611,
+      "support_id": 30172,
+      "name": "꼬리 올리기",
+      "core": false,
+      "raw_points": 2.8,
+      "points": 0.7
+    }
+  ],
+  "scenario_card": 30257,
+  "scenario_lb": 4,
+  "scenario_min_lb": 3,
+  "coverage": "reviewed_partial",
+  "provisional": false,
+  "reference_raw": 419.1108,
+  "relative_score": 95.098,
+  "reference_kind": "stored beam + guide reference",
+  "reference_exceeded": false,
+  "note": "static index, not win rate; >100 means reference exceeded; scenario effects not scored; lower-LB friend accepted only above policy threshold; missing skill data not proof of no value"
+}

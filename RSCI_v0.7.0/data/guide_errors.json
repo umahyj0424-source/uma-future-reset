@@ -1,0 +1,20 @@
+[
+  {
+    "case": "E05-sen",
+    "template": "1",
+    "ids": "30275;30242;30022;30283;30172;30276",
+    "reason": "duplicate/trainee character"
+  },
+  {
+    "case": "E05-sen",
+    "template": "1",
+    "ids": "30275;30242;30022;30256;30172;30276",
+    "reason": "duplicate/trainee character"
+  },
+  {
+    "case": "E05-sen",
+    "template": "1",
+    "ids": "30275;30242;30022;30234;30172;30276",
+    "reason": "duplicate/trainee character"
+  }
+]

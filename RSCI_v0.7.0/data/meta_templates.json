@@ -1,0 +1,785 @@
+{
+  "version": "0.3-pilot",
+  "scope": "6 reviewed event/style cases, 9 templates, source-text reconstructed. No actual player usage data. Not exhaustive; unknown alternatives excluded.",
+  "rules": {
+    "rental_max": 1,
+    "slots": 6,
+    "normal_ssr_min_lb": 4,
+    "normal_min_lb_status": "conservative prototype assumption, not verified individual minimum",
+    "scenario_min_lb_sources": {
+      "friend_tucker_brine": "https://gamewith.jp/uma-musume/article/show/505327",
+      "friend_hoshina": "https://gamewith.jp/uma-musume/article/show/526724"
+    },
+    "same_character_forbidden": true,
+    "rental_assumption": "all listed cards available at required LB from friends, at event time; no rental deck system",
+    "conditional_excluded": true,
+    "grade_status": "manual interpretation of source recommendations; no win probability"
+  },
+  "cards": {
+    "speed_almond_eye": {
+      "name": "스피드 아몬드 아이",
+      "type": "스피드",
+      "character": "almond_eye",
+      "default_min_lb": 4
+    },
+    "speed_still_in_love": {
+      "name": "스피드 스틸 인 러브",
+      "type": "스피드",
+      "character": "still_in_love",
+      "default_min_lb": 4
+    },
+    "guts_stay_gold": {
+      "name": "근성 스테이 골드",
+      "type": "근성",
+      "character": "stay_gold",
+      "default_min_lb": 4
+    },
+    "power_tamamo_cross": {
+      "name": "파워 타마모 크로스",
+      "type": "파워",
+      "character": "tamamo_cross",
+      "default_min_lb": 4
+    },
+    "wisdom_symboli_rudolf": {
+      "name": "지능 심볼리 루돌프",
+      "type": "지능",
+      "character": "symboli_rudolf",
+      "default_min_lb": 4
+    },
+    "friend_tucker_brine": {
+      "name": "친구 터커 브라인",
+      "type": "친구",
+      "character": "tucker_brine",
+      "default_min_lb": 3
+    },
+    "power_mejiro_ardan": {
+      "name": "파워 메지로 아르당",
+      "type": "파워",
+      "character": "mejiro_ardan",
+      "default_min_lb": 4
+    },
+    "wisdom_mejiro_mcqueen": {
+      "name": "지능 메지로 맥퀸",
+      "type": "지능",
+      "character": "mejiro_mcqueen",
+      "default_min_lb": 4
+    },
+    "speed_admire_groove": {
+      "name": "스피드 어드마이어 그루브",
+      "type": "스피드",
+      "character": "admire_groove",
+      "default_min_lb": 4
+    },
+    "wisdom_daring_tact": {
+      "name": "지능 데어링 택트",
+      "type": "지능",
+      "character": "daring_tact",
+      "default_min_lb": 4
+    },
+    "speed_dream_journey": {
+      "name": "스피드 드림 저니",
+      "type": "스피드",
+      "character": "dream_journey",
+      "default_min_lb": 4
+    },
+    "wisdom_durandal": {
+      "name": "지능 듀란달",
+      "type": "지능",
+      "character": "durandal",
+      "default_min_lb": 4
+    },
+    "power_buena_vista": {
+      "name": "파워 부에나 비스타",
+      "type": "파워",
+      "character": "buena_vista",
+      "default_min_lb": 4
+    },
+    "guts_hishi_amazon": {
+      "name": "근성 히시 아마존",
+      "type": "근성",
+      "character": "hishi_amazon",
+      "default_min_lb": 4
+    },
+    "guts_curren_chan": {
+      "name": "근성 카렌짱",
+      "type": "근성",
+      "character": "curren_chan",
+      "default_min_lb": 4
+    },
+    "speed_calstone_light_o": {
+      "name": "스피드 칼스톤 라이트 오",
+      "type": "스피드",
+      "character": "calstone_light_o",
+      "default_min_lb": 4
+    },
+    "power_ks_miracle": {
+      "name": "파워 케이에스 미라클",
+      "type": "파워",
+      "character": "ks_miracle",
+      "default_min_lb": 4
+    },
+    "power_nishino_flower": {
+      "name": "파워 니시노 플라워",
+      "type": "파워",
+      "character": "nishino_flower",
+      "default_min_lb": 4
+    },
+    "speed_tokai_teio_onsen": {
+      "name": "스피드 토카이 테이오 (온천)",
+      "type": "스피드",
+      "character": "tokai_teio",
+      "default_min_lb": 4
+    },
+    "speed_line_craft": {
+      "name": "스피드 라인 크래프트",
+      "type": "스피드",
+      "character": "line_craft",
+      "default_min_lb": 4
+    },
+    "guts_fuji_kiseki_new": {
+      "name": "근성 후지 키세키 (신)",
+      "type": "근성",
+      "character": "fuji_kiseki",
+      "default_min_lb": 4
+    },
+    "guts_fuji_kiseki_old": {
+      "name": "근성 후지 키세키 (구)",
+      "type": "근성",
+      "character": "fuji_kiseki",
+      "default_min_lb": 4
+    },
+    "guts_orfevre": {
+      "name": "근성 오르페브르",
+      "type": "근성",
+      "character": "orfevre",
+      "default_min_lb": 4
+    },
+    "wisdom_daring_heart": {
+      "name": "지능 데어링 하트",
+      "type": "지능",
+      "character": "daring_heart",
+      "default_min_lb": 4
+    },
+    "wisdom_ikuno_dictus": {
+      "name": "지능 이쿠노 딕터스",
+      "type": "지능",
+      "character": "ikuno_dictus",
+      "default_min_lb": 4
+    },
+    "wisdom_taiki_shuttle": {
+      "name": "지능 타이키 셔틀",
+      "type": "지능",
+      "character": "taiki_shuttle",
+      "default_min_lb": 4
+    },
+    "friend_hoshina": {
+      "name": "친구 호시나 (온천)",
+      "type": "친구",
+      "character": "hoshina",
+      "default_min_lb": 0
+    },
+    "wisdom_win_variation": {
+      "name": "지능 윈 바리아시옹",
+      "type": "지능",
+      "character": "win_variation",
+      "default_min_lb": 4
+    },
+    "stamina_fenomeno": {
+      "name": "스태미나 페노메노",
+      "type": "스태미나",
+      "character": "fenomeno",
+      "default_min_lb": 4
+    },
+    "stamina_air_shakur": {
+      "name": "스태미나 에어 샤커",
+      "type": "스태미나",
+      "character": "air_shakur",
+      "default_min_lb": 4
+    },
+    "stamina_mejiro_mcqueen": {
+      "name": "스태미나 메지로 맥퀸 (교환)",
+      "type": "스태미나",
+      "character": "mejiro_mcqueen",
+      "default_min_lb": 4
+    },
+    "power_fine_motion": {
+      "name": "파워 파인 모션",
+      "type": "파워",
+      "character": "fine_motion",
+      "default_min_lb": 4
+    }
+  },
+  "cases": [
+    {
+      "id": "E01-sen",
+      "month": "2025-09",
+      "course": "교토 잔디 2000m",
+      "style": "선행",
+      "source": "https://umamusumelabo.com/ikusei/chanmi-senkouikusei-202509",
+      "templates": [
+        {
+          "id": "1",
+          "grade": "preferred",
+          "slots": [
+            [
+              {
+                "card": "speed_almond_eye",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "power_tamamo_cross",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "power_mejiro_ardan",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "guts_stay_gold",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "wisdom_symboli_rudolf",
+                "grade": "preferred"
+              },
+              {
+                "card": "wisdom_mejiro_mcqueen",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "friend_tucker_brine",
+                "grade": "preferred"
+              }
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "id": "2",
+          "grade": "preferred",
+          "slots": [
+            [
+              {
+                "card": "speed_almond_eye",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "speed_still_in_love",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "power_tamamo_cross",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "guts_stay_gold",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "wisdom_symboli_rudolf",
+                "grade": "preferred"
+              },
+              {
+                "card": "wisdom_mejiro_mcqueen",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "friend_tucker_brine",
+                "grade": "preferred"
+              }
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "id": "3",
+          "grade": "alternative",
+          "slots": [
+            [
+              {
+                "card": "speed_almond_eye",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "speed_still_in_love",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "power_tamamo_cross",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "power_mejiro_ardan",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "wisdom_symboli_rudolf",
+                "grade": "preferred"
+              },
+              {
+                "card": "wisdom_mejiro_mcqueen",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "friend_tucker_brine",
+                "grade": "preferred"
+              }
+            ]
+          ],
+          "note": "근성 제외형"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "E01-sashi",
+      "month": "2025-09",
+      "course": "교토 잔디 2000m",
+      "style": "선입",
+      "source": "https://umamusumelabo.com/ikusei/chanmi-sasiikusei-202509",
+      "templates": [
+        {
+          "id": "1",
+          "grade": "preferred",
+          "slots": [
+            [
+              {
+                "card": "speed_admire_groove",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "speed_almond_eye",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "power_tamamo_cross",
+                "grade": "preferred"
+              },
+              {
+                "card": "power_mejiro_ardan",
+                "grade": "alternative"
+              }
+            ],
+            [
+              {
+                "card": "guts_stay_gold",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "wisdom_daring_tact",
+                "grade": "preferred"
+              },
+              {
+                "card": "wisdom_symboli_rudolf",
+                "grade": "alternative"
+              }
+            ],
+            [
+              {
+                "card": "friend_tucker_brine",
+                "grade": "preferred"
+              }
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "id": "2",
+          "grade": "alternative",
+          "slots": [
+            [
+              {
+                "card": "speed_admire_groove",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "speed_almond_eye",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "power_tamamo_cross",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "power_mejiro_ardan",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "wisdom_daring_tact",
+                "grade": "preferred"
+              },
+              {
+                "card": "wisdom_symboli_rudolf",
+                "grade": "alternative"
+              }
+            ],
+            [
+              {
+                "card": "friend_tucker_brine",
+                "grade": "preferred"
+              }
+            ]
+          ],
+          "note": "본문의 근성→파워 제안과 명시 후보로 재구성"
+        }
+      ],
+      "notes": [
+        "스틸 육성 시 어드마이어 그루브 필요도가 낮아질 수 있으나 별도 덱 미등록"
+      ]
+    },
+    {
+      "id": "E01-oi",
+      "month": "2025-09",
+      "course": "교토 잔디 2000m",
+      "style": "추입",
+      "source": "https://umamusumelabo.com/ikusei/chanmi-oikomiikusei-202509",
+      "templates": [
+        {
+          "id": "1",
+          "grade": "preferred",
+          "slots": [
+            [
+              {
+                "card": "speed_almond_eye",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "speed_dream_journey",
+                "grade": "preferred"
+              },
+              {
+                "card": "speed_still_in_love",
+                "grade": "alternative"
+              }
+            ],
+            [
+              {
+                "card": "power_tamamo_cross",
+                "grade": "preferred"
+              },
+              {
+                "card": "power_buena_vista",
+                "grade": "alternative"
+              }
+            ],
+            [
+              {
+                "card": "guts_stay_gold",
+                "grade": "preferred"
+              },
+              {
+                "card": "guts_hishi_amazon",
+                "grade": "alternative"
+              }
+            ],
+            [
+              {
+                "card": "wisdom_durandal",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "friend_tucker_brine",
+                "grade": "preferred"
+              }
+            ]
+          ],
+          "note": ""
+        }
+      ],
+      "notes": [
+        "급강하 인자 확보 시 지능 타이신 대체 가능: 조건부이므로 기본 탐색 제외"
+      ]
+    },
+    {
+      "id": "E02-sen",
+      "month": "2025-10",
+      "course": "니가타 잔디 1200m",
+      "style": "선행",
+      "source": "https://umamusumelabo.com/ikusei/chanmi-senkouikusei-202510",
+      "templates": [
+        {
+          "id": "1",
+          "grade": "preferred",
+          "slots": [
+            [
+              {
+                "card": "speed_calstone_light_o",
+                "grade": "preferred"
+              },
+              {
+                "card": "speed_almond_eye",
+                "grade": "alternative"
+              }
+            ],
+            [
+              {
+                "card": "power_tamamo_cross",
+                "grade": "preferred"
+              },
+              {
+                "card": "power_mejiro_ardan",
+                "grade": "alternative"
+              },
+              {
+                "card": "power_ks_miracle",
+                "grade": "alternative"
+              },
+              {
+                "card": "power_nishino_flower",
+                "grade": "alternative"
+              }
+            ],
+            [
+              {
+                "card": "guts_curren_chan",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "guts_stay_gold",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "wisdom_mejiro_mcqueen",
+                "grade": "preferred"
+              },
+              {
+                "card": "wisdom_symboli_rudolf",
+                "grade": "alternative"
+              }
+            ],
+            [
+              {
+                "card": "friend_tucker_brine",
+                "grade": "preferred"
+              }
+            ]
+          ],
+          "note": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "E04-sen",
+      "month": "2025-12",
+      "course": "한신 잔디 1600m",
+      "style": "선행",
+      "source": "https://umamusumelabo.com/ikusei/chanmi-senkouikusei-202512",
+      "templates": [
+        {
+          "id": "1",
+          "grade": "preferred",
+          "slots": [
+            [
+              {
+                "card": "speed_tokai_teio_onsen",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "speed_almond_eye",
+                "grade": "preferred"
+              },
+              {
+                "card": "speed_line_craft",
+                "grade": "preferred"
+              },
+              {
+                "card": "speed_still_in_love",
+                "grade": "alternative"
+              }
+            ],
+            [
+              {
+                "card": "power_tamamo_cross",
+                "grade": "preferred"
+              },
+              {
+                "card": "power_mejiro_ardan",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "guts_stay_gold",
+                "grade": "preferred"
+              },
+              {
+                "card": "guts_fuji_kiseki_new",
+                "grade": "alternative"
+              },
+              {
+                "card": "guts_fuji_kiseki_old",
+                "grade": "alternative"
+              },
+              {
+                "card": "guts_orfevre",
+                "grade": "alternative"
+              }
+            ],
+            [
+              {
+                "card": "wisdom_daring_heart",
+                "grade": "preferred"
+              },
+              {
+                "card": "wisdom_ikuno_dictus",
+                "grade": "alternative"
+              },
+              {
+                "card": "wisdom_mejiro_mcqueen",
+                "grade": "alternative"
+              },
+              {
+                "card": "wisdom_symboli_rudolf",
+                "grade": "alternative"
+              },
+              {
+                "card": "wisdom_taiki_shuttle",
+                "grade": "alternative"
+              }
+            ],
+            [
+              {
+                "card": "friend_hoshina",
+                "grade": "preferred"
+              }
+            ]
+          ],
+          "note": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "E05-sen",
+      "month": "2026-01",
+      "course": "나카야마 잔디 2500m",
+      "style": "선행",
+      "source": "https://umamusumelabo.com/ikusei/chanmi-senkouikusei-202601",
+      "templates": [
+        {
+          "id": "1",
+          "grade": "preferred",
+          "slots": [
+            [
+              {
+                "card": "speed_tokai_teio_onsen",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "speed_almond_eye",
+                "grade": "preferred"
+              }
+            ],
+            [
+              {
+                "card": "stamina_fenomeno",
+                "grade": "preferred"
+              },
+              {
+                "card": "stamina_air_shakur",
+                "grade": "alternative"
+              },
+              {
+                "card": "stamina_mejiro_mcqueen",
+                "grade": "alternative"
+              }
+            ],
+            [
+              {
+                "card": "power_fine_motion",
+                "grade": "preferred"
+              },
+              {
+                "card": "power_tamamo_cross",
+                "grade": "alternative"
+              },
+              {
+                "card": "power_mejiro_ardan",
+                "grade": "alternative"
+              }
+            ],
+            [
+              {
+                "card": "wisdom_win_variation",
+                "grade": "preferred"
+              },
+              {
+                "card": "wisdom_symboli_rudolf",
+                "grade": "alternative"
+              },
+              {
+                "card": "wisdom_mejiro_mcqueen",
+                "grade": "alternative"
+              }
+            ],
+            [
+              {
+                "card": "friend_hoshina",
+                "grade": "preferred"
+              }
+            ]
+          ],
+          "note": ""
+        }
+      ],
+      "notes": []
+    }
+  ]
+}

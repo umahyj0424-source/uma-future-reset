@@ -1,0 +1,44 @@
+CM-40 done
+CM-41 done
+LoH-13 done
+CM-42 done
+CM-43 done
+LoH-14 done
+CM-44 done
+CM-45 done
+{
+  "events": 8,
+  "cases": 32,
+  "reviewed_partial": 24,
+  "top_rows": 320,
+  "guide_combinations": 180,
+  "guide_excluded": 3,
+  "candidate_evaluations": 3968,
+  "sqlite_integrity": "ok",
+  "reference": "approximate; 8 cards/type, beam 32, guide combinations included",
+  "common_anchors": {
+    "FT": 28.8825,
+    "NT": 11.713049999999999,
+    "SP": 6.51876,
+    "FR": 1.1025
+  },
+  "skill_weights": {
+    "core": 25,
+    "S": 8,
+    "core_decay": [
+      1,
+      0.7,
+      0.4
+    ],
+    "support_decay": [
+      1,
+      1,
+      0.75,
+      0.75,
+      0.5,
+      0.5,
+      0.25,
+      0.25
+    ]
+  }
+}
