@@ -1,9 +1,4 @@
-# UMA FUTURE RESET — RSCI v0.8.1 alpha
-
-Static GitHub Pages frontend using the original RSCI_v0.7.0 engine and data, unchanged.
-- Full Japanese snapshot catalog search; current inventory and multiple dated cumulative limit-break plans are separate, stored locally.
-- Plans become available only on/after Japanese release and acquisition date; later entries cannot reduce an already attained limit break.
-- Account analysis, one rental, personal acquisition screening and re-evaluation include these plans.
-- General reroll board is a provisional restricted-library estimator: 60 fixed-seed synthetic rosters, 30/50/70% candidate ownership, saved top decks + guide combinations + starting-date SSR archetype seeds and single-slot swaps evaluated by v0.7.0, max one rental, conditional mean improvement on feasible-baseline trials, separate scenario section. Defaults to partially reviewed skill cases and automatic full-LB future scenario friends. Not full roster sampling or an exhaustive marginal optimizer.
-- Unranked and out-of-library cards are not low-tier claims. Thresholds relative to max are heuristic. No art assets included.
-- GitHub Pages main / root; pinned Pyodide runtime from jsDelivr. No server storage. 100 is approximate stored reference, not win rate.
+# UMA FUTURE RESET — RSCI v0.8.2 alpha
+Korean-server calendar view; original RSCI_v0.7.0 data unchanged on disk. Runtime overlays release and event dates and recomputes KR reference candidates. Existing release_ko and announced December pickup dates take precedence; future releases otherwise use JP+476 days estimates. One unknown historical card excluded. See site/kr_schedule.json. Dec 2026 LoH-12 not scored.
+Existing JP plans migrated once, with original local backup. Verify migrated dates.
+Reroll board: near-best (within two relative points) deck inclusion share summed over events, 60% usage rate + 40% normalized marginal gain. Main style 70%, other styles 10% each; reviewed cases renormalized. Synthetic rosters and restricted candidate library, not observed usage or win rates. Tier thresholds heuristic. PNG export via native Canvas (text/type color, no artwork). No server storage. GitHub Pages main/root, pinned Pyodide.

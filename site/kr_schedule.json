@@ -1,0 +1,38 @@
+{
+  "as_of": "2026-12-07",
+  "default_start": "2026-12-13",
+  "anchor_jp": "2025-08-24",
+  "anchor_kr": "2026-12-13",
+  "forecast_offset_days": 476,
+  "card_overrides": {
+    "10132": "2026-12-13",
+    "10133": "2026-12-13",
+    "10134": "2026-12-13",
+    "10135": "2026-12-18",
+    "10136": "2026-12-18",
+    "20090": "2026-12-29",
+    "30264": "2026-12-13",
+    "30265": "2026-12-13",
+    "30267": "2026-12-18",
+    "30268": "2026-12-18",
+    "30270": "2026-12-29"
+  },
+  "event_dates": {
+    "CM-40": "2027-01-11",
+    "CM-41": "2027-02-11",
+    "LoH-13": "2027-03-12",
+    "CM-42": "2027-04-11",
+    "CM-43": "2027-05-13",
+    "LoH-14": "2027-06-06",
+    "CM-44": "2027-07-11",
+    "CM-45": "2027-08-12"
+  },
+  "sources": [
+    "https://gagether.wiki/ko/games/umamusume/browse?kind=pickup",
+    "https://gametora.com/ko/umamusume/events/champions-meeting",
+    "https://gametora.com/ko/umamusume/events/league-of-heroes",
+    "https://namu.moe/w/우마무스메%20프리티%20더비/이벤트/챔피언스%20미팅/5회차",
+    "https://gametora.com/ko/umamusume/supports/30276-kiyoko-hoshina"
+  ],
+  "note": "All PvP dates treated as estimates; no independently verified official event dates. Other future card dates use JP+476 days. Missing historical card excluded. LoH-12 not scored."
+}
